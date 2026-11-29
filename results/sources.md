@@ -1,6 +1,6 @@
 # Sources searched
 
-Run of 2026-11-28 19:00 UTC. "Matches" counts physician postings that made the report (before repeats across sources and locations are merged).
+Run of 2026-11-29 19:26 UTC. "Matches" counts physician postings that made the report (before repeats across sources and locations are merged).
 
 | Source | Board or page | Status | Postings | Matches | Note |
 |---|---|---|---|---|---|
@@ -24,7 +24,7 @@ Run of 2026-11-28 19:00 UTC. "Matches" counts physician postings that made the r
 | Function Health | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-11-18) |
 | Glass Health | lever:glass-health-inc | ✅ ok | 4 | 0 |  |
 | Google Jobs (via SerpApi) | google_jobs | ⏭️ skipped | 0 | 0 | add a SERPAPI_KEY secret to turn this on |
-| Handshake | ashby:handshake | ✅ ok | 71 | 0 | auto-detected |
+| Handshake | ashby:handshake | ✅ ok | 69 | 0 | auto-detected |
 | Heidi Health | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-11-18) |
 | Hippocratic AI | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-11-18) |
 | Infinitus Systems | ashby:infinitus | ✅ ok | 9 | 0 | auto-detected |
@@ -36,9 +36,9 @@ Run of 2026-11-28 19:00 UTC. "Matches" counts physician postings that made the r
 | Nabla | ashby:nabla | ✅ ok | 11 | 0 | auto-detected |
 | Navina | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-11-18) |
 | Notable Health | ashby:notable | ✅ ok | 9 | 0 | auto-detected |
-| OpenAI | ashby:openai | ✅ ok | 876 | 0 |  |
+| OpenAI | ashby:openai | ✅ ok | 877 | 0 |  |
 | OpenEvidence | ashby:openevidence | ✅ ok | 7 | 0 | auto-detected |
-| OpenTrain AI (medical jobs) | https://www.opentrain.ai/jobs/category/medical-health/ | ✅ ok | 25 | 15 | 25 physician-looking links, 25 opened |
+| OpenTrain AI (medical jobs) | https://www.opentrain.ai/jobs/category/medical-health/ | ✅ ok | 25 | 17 | 25 physician-looking links, 25 opened |
 | Pareto AI | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-11-18) |
 | PathAI | greenhouse:pathai | ✅ ok | 19 | 0 | auto-detected |
 | Prolific | greenhouse:prolificacademicltd | ✅ ok | 4,273 | 363 |  |
@@ -51,7 +51,7 @@ Run of 2026-11-28 19:00 UTC. "Matches" counts physician postings that made the r
 | SuperAnnotate | lever:superannotate | ✅ ok | 3 | 0 | auto-detected |
 | Surge AI | ashby:surge-ai | ✅ ok | 36 | 0 | auto-detected |
 | Tempus | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-11-18) |
-| Toloka AI | workable:toloka-ai | ✅ ok | 2,769 | 0 |  |
+| Toloka AI | workable:toloka-ai | ✅ ok | 2,919 | 0 |  |
 | Truveta | greenhouse:truveta | ✅ ok | 34 | 0 | auto-detected |
 | Turing | greenhouse:turing | ✅ ok | 31 | 0 | auto-detected |
 | Turing (careers page) | https://turing.betterteam.com/ | ✅ ok | 2 | 0 | 2 physician-looking links, 2 opened |
