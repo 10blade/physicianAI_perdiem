@@ -1,8 +1,8 @@
 # Physician AI tasks paying $100+/hr
 
-Updated **2026-12-02 09:11 UTC** · 39 of 53 sources searched · 11,671 postings scanned
+Updated **2026-12-03 13:37 UTC** · 39 of 53 sources searched · 11,704 postings scanned
 
-## ✅ Pays $100/hr or more — 31 roles
+## ✅ Pays $100/hr or more — 33 roles
 
 |  | Company | Role | Pay | Type | Location | Posted |
 |---|---|---|---|---|---|---|
@@ -13,18 +13,21 @@ Updated **2026-12-02 09:11 UTC** · 39 of 53 sources searched · 11,671 postings
 |  | Prolific | [Cardiologists (Freelance - Remote)](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4883924101) | $48–$200/hr | flexible | 63 listings · Remote | 2026-06-04 |
 |  | Prolific | [Ophthalmologists (Freelance - Remote)](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4884392101) | $48–$200/hr | flexible | 29 listings · Remote | 2026-06-05 |
 |  | Prolific | [Pathologists (Freelance - Remote)](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4883871101) | $48–$200/hr | flexible | 66 listings · Remote | 2026-06-04 |
+| 🆕 | OpenTrain AI | [Hematology Physician Medical AI Reviewer](https://www.opentrain.ai/jobs/hematology-physician--cmwt5hwrs000008l5foc5ikj3/) | $150–$180/hr | CONTRACTOR | Remote (United States) | 2026-11-23 |
 |  | Counsel Health | [Physician, Virtual Care (Evenings/Weekends, IMLC Required)](https://jobs.ashbyhq.com/counsel/fb46b812-ee06-4ff3-82f3-fa5de0e77203) | $125–$170/hr | Contract | Remote - US | 2026-05-13 |
 |  | Counsel Health | [Physician, Virtual Care (Part-Time, IMLC Required)](https://jobs.ashbyhq.com/counsel/f3cbda4f-5db9-44e0-b8d2-b32200ffaf1f) | $125–$170/hr | Contract | Remote - US | 2026-05-13 |
 |  | OpenTrain AI | [Dermatologist AI Evaluation Expert (English)](https://www.opentrain.ai/jobs/dermatology-ai-evaluation-expert--cmx175lbp00dp08k2mmkt97dc/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-11-29 |
 |  | OpenTrain AI | [Endocrinologist Clinical AI Review](https://www.opentrain.ai/jobs/endocrinology-ai-training-expert--cmx187ona000c08jvevl8ua3a/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-11-29 |
+| 🆕 | OpenTrain AI | [General Surgeon (English) AI Evaluation Expert](https://www.opentrain.ai/jobs/general-surgery-ai-evaluation-expert--cmx6obmru000f07jugber22fi/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-02 |
 |  | OpenTrain AI | [Infectious Disease Physician AI Clinical Reviewer](https://www.opentrain.ai/jobs/infectious-disease-ai-clinical-reviewer--cmx3rbbhc000b08lbd7qlpbl9/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-11-30 |
 |  | OpenTrain AI | [Nephrologist, Nephrology AI Evaluation Expert](https://www.opentrain.ai/jobs/nephrology-ai-evaluation-expert--cmx17o59m00e208kzcr4c589v/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-11-29 |
-| 🆕 | OpenTrain AI | [Oncologist AI Evaluation Expert (English)](https://www.opentrain.ai/jobs/oncology-ai-evaluation-expert--cmx40yiz0000508l8i0iosn2r/) | $50–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-01 |
 |  | OpenTrain AI | [Ophthalmologist AI Evaluation Expert (English)](https://www.opentrain.ai/jobs/ophthalmology-ai-evaluation-expert--cmx17o4pa00ds08kz1ekx8thj/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-11-29 |
 |  | OpenTrain AI | [Radiation Oncologist AI Data Review Expert](https://www.opentrain.ai/jobs/radiation-oncology-ai-data-review-expert--cmwwjxt0p000a02p6vnh8biid/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-11-25 |
+| 🆕 | Prolific | [AI Training - Doctors who hold an advanced degree in non-medical field](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5057049101) | $150/hr | flexible | Remote | 2026-12-02 |
+| 🆕 | Prolific | [AI Training - Physicians who hold an advanced degree in non-medical field](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5057137101) | $150/hr | flexible | Remote | 2026-12-02 |
 |  | Prolific | [Doctors - AI Training](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4854898101) | $80–$150/hr | flexible | 45 listings · Remote | 2026-04-29 |
-|  | OpenTrain AI | [Medical Doctor / Physician](https://www.opentrain.ai/jobs/medical-ai-content-review-physician--cmwplroiu00hf07ifefk1ir3m/) | $140/hr | CONTRACTOR, PART TIME | Remote (Mexico) | 2026-11-20 |
-|  | OpenTrain AI | [Psychiatrist, Psychiatric AI Evaluation Expert](https://www.opentrain.ai/jobs/psychiatric-ai-evaluation-expert--cmwskwsjt007b08jytjfmqmk1/) | $120–$140/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-11-23 |
+| 🆕 | OpenTrain AI (medical jobs) | [Medical Doctor / Physician (Mexico Only)](https://www.opentrain.ai/jobs/medical-ai-content-review-physician--cmwplroiu00hf07ifefk1ir3m/) | $140/hr | flexible |  | — |
+| 🆕 | OpenTrain AI (medical jobs) | [Psychiatrist, Psychiatric AI Evaluation Expert](https://www.opentrain.ai/jobs/psychiatric-ai-evaluation-expert--cmwskwsjt007b08jytjfmqmk1/) | $120–$140/hr | flexible |  | — |
 |  | Prolific | [AI Research Participants - United States (Remote) — 70 roles incl. Physicians, Family Med…](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5019381101) | $130+/hr | flexible | 70 listings · Remote; United States | 2026-10-29 |
 |  | Prolific | [AI Research Participants - United States — 14 roles incl. Cardiologist, Critical Care Phy…](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5020499101) | $130+/hr | flexible | 28 listings · Remote; United States | 2026-10-29 |
 |  | Prolific | [AI Training - Improving AI Trust and Safety - United States (Remote) — 46 roles incl. Phy…](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5040417101) | $130+/hr | flexible | 46 listings · Remote | 2026-11-18 |
@@ -32,24 +35,21 @@ Updated **2026-12-02 09:11 UTC** · 39 of 53 sources searched · 11,671 postings
 |  | 24-MAG | [Remote \| Hospitalist Physician — $100–$120/hour](https://www.careers-page.com/24-mag/job/63839YWR) | $100–$120/hr | OTHER | New York, United States | 2026-10-23 |
 |  | Invisible / Meridial | [Medical Doctor (UK) - Freelance AI Trainer Project](https://job-boards.eu.greenhouse.io/agency/jobs/4687929101) | $40–$120/hr | flexible | United Kingdom | 2025-10-08 |
 |  | Invisible / Meridial | [Medical Doctor (US) - Freelance AI Trainer Project](https://job-boards.eu.greenhouse.io/agency/jobs/4687913101) | $40–$120/hr | flexible | United States of America | 2025-10-08 |
-| 🆕 | OpenTrain AI | [Internal Medicine Physician for Medical AI Evaluation](https://www.opentrain.ai/jobs/internal-medicine-physician-for-medical-ai-evaluation--cmx40yjjs000f08l8mssvowyj/) | $40–$120/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-01 |
-| 🆕 | OpenTrain AI | [Obstetrics and Gynecology Physician AI Evaluator](https://www.opentrain.ai/jobs/obstetrics-and-gynecology-ai-evaluation-physician--cmx3rbaup000108lbgugvoxqt/) | $50–$120/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-11-30 |
-| 🆕 | OpenTrain AI | [Physician Expert Panel AI Training Role (English)](https://www.opentrain.ai/jobs/physician-ai-training-expert--cmx19beps000s08jsvmi58wwi/) | $80–$120/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-11-29 |
+|  | OpenTrain AI | [Physician Expert Panel AI Training Role (English)](https://www.opentrain.ai/jobs/physician-ai-training-expert--cmx19beps000s08jsvmi58wwi/) | $80–$120/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-11-29 |
 |  | 24-MAG | [Remote \| Hospitalist Physician — $70–$115/hour](https://www.careers-page.com/24-mag/job/7X7X9343) | $70–$115/hr | OTHER | New York, United States | 2026-10-23 |
+| 🆕 | OpenTrain AI | [Critical Care Physician (Intensivist) (English)](https://www.opentrain.ai/jobs/critical-care-physician-ai-evaluation-expert--cmx6obm9k000507ju8zgayfai/) | $80–$100/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-02 |
 |  | OpenTrain AI | [Psychiatrist, Psychiatric Documentation AI Evaluator](https://www.opentrain.ai/jobs/psychiatric-documentation-ai-evaluation-expert--cmwtfy0pl004t08lbmhs1lzf7/) | $80–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-11-23 |
 
 🆕 = new since the last run. Pay is copied from the posting; a role counts when the top of the posted range reaches $100/hr. ≈ marks an hourly estimate converted from a daily (÷8) or annual (÷2,080) figure.
 
-## 🟡 Physician roles with flexible hours, pay not posted — 13
+## 🟡 Physician roles with flexible hours, pay not posted — 11
 
 These match on role and schedule but the posting gives no rate. Many pay well; check before applying.
 
 |  | Company | Role | Type | Location | Posted |
 |---|---|---|---|---|---|
+| 🆕 | OpenTrain AI | [Medical Expert Dermatology](https://www.opentrain.ai/jobs/medical-expert-dermatology--cmx3pfrzw003y08i901fxifpx/) | CONTRACTOR, PART TIME | Remote (United States) | 2026-11-30 |
 |  | Invisible / Meridial | [Medical Specialist (Fluent in Arabic) - Freelance AI Trainer Project](https://job-boards.eu.greenhouse.io/agency/jobs/4699862101) | flexible | 2 listings · World Wide - Remote / United St… | 2025-10-24 |
-|  | OpenTrain AI | [Dermatology Medical AI Evaluation Expert](https://www.opentrain.ai/jobs/dermatology-medical-ai-evaluation-expert--cmwtpg69200d108kzw7on4hwb/) | CONTRACTOR, PART TIME | Remote (India) | 2026-11-23 |
-|  | OpenTrain AI | [Medical Expert Dermatology (US AI Nutrition Review)](https://www.opentrain.ai/jobs/us-medical-expert-dermatology--cmwff9td6005608l5s43kqe8f/) | CONTRACTOR, PART TIME | Remote (United States) | 2026-11-13 |
-|  | OpenTrain AI | [Medical Expert in Dermatology](https://www.opentrain.ai/jobs/medical-expert-dermatology--cmx3pfrzw003y08i901fxifpx/) | CONTRACTOR, PART TIME | Remote (United States) | 2026-11-30 |
 |  | Prolific | [AI Trainer - Doctors - Japan](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5042309101) | flexible | Remote | 2026-11-19 |
 |  | Prolific | [AI Trainer - Internal Medicine Doctor - Japan](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5042313101) | flexible | Remote | 2026-11-19 |
 |  | Prolific | [AI Trainer - Internal Medicine Physicians](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5042311101) | flexible | 2 listings · Remote | 2026-11-19 |

@@ -9,42 +9,42 @@
   "ashby:counsel:f3cbda4f-5db9-44e0-b8d2-b32200ffaf1f": {
     "company": "Counsel Health",
     "first_seen": "2026-11-04",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Physician, Virtual Care (Part-Time, IMLC Required)"
   },
   "ashby:counsel:fb46b812-ee06-4ff3-82f3-fa5de0e77203": {
     "company": "Counsel Health",
     "first_seen": "2026-11-04",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Physician, Virtual Care (Evenings/Weekends, IMLC Required)"
   },
   "greenhouse:agency:4687913101": {
     "company": "Invisible / Meridial",
     "first_seen": "2026-11-04",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Medical Doctor (US) - Freelance AI Trainer Project"
   },
   "greenhouse:agency:4687929101": {
     "company": "Invisible / Meridial",
     "first_seen": "2026-11-04",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Medical Doctor (UK) - Freelance AI Trainer Project"
   },
   "greenhouse:agency:4699862101": {
     "company": "Invisible / Meridial",
     "first_seen": "2026-11-04",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "pay_unlisted",
     "title": "Medical Specialist (Fluent in Arabic) - Freelance AI Trainer Project"
   },
   "greenhouse:prolificacademicltd:4854898101": {
     "company": "Prolific",
     "first_seen": "2026-11-04",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Doctors - AI Training"
   },
@@ -352,14 +352,14 @@
   "greenhouse:prolificacademicltd:4883871101": {
     "company": "Prolific",
     "first_seen": "2026-11-04",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Pathologists (Freelance - Remote)"
   },
   "greenhouse:prolificacademicltd:4883924101": {
     "company": "Prolific",
     "first_seen": "2026-11-04",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Cardiologists (Freelance - Remote)"
   },
@@ -786,7 +786,7 @@
   "greenhouse:prolificacademicltd:4884392101": {
     "company": "Prolific",
     "first_seen": "2026-11-04",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Ophthalmologists (Freelance - Remote)"
   },
@@ -1423,7 +1423,7 @@
   "greenhouse:prolificacademicltd:5019381101": {
     "company": "Prolific",
     "first_seen": "2026-11-04",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "AI Research Participants - United States (Remote) — 70 roles incl. Physicians, Family Medicine Physician, Telemedicine Physician"
   },
@@ -1486,7 +1486,7 @@
   "greenhouse:prolificacademicltd:5020499101": {
     "company": "Prolific",
     "first_seen": "2026-11-04",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "AI Research Participants - United States — 14 roles incl. Cardiologist, Critical Care Physician, Cruise Ship Physician"
   },
@@ -2011,7 +2011,7 @@
   "greenhouse:prolificacademicltd:5040417101": {
     "company": "Prolific",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "AI Training - Improving AI Trust and Safety - United States (Remote) — 46 roles incl. Physicians, Family Medicine Physician, Telemedicine Physician"
   },
@@ -2025,63 +2025,77 @@
   "greenhouse:prolificacademicltd:5041607101": {
     "company": "Prolific",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "pay_unlisted",
     "title": "AI Training - Japan — 8 roles incl. Doctors, Physicians, Internal Medicine Physician"
   },
   "greenhouse:prolificacademicltd:5042309101": {
     "company": "Prolific",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "pay_unlisted",
     "title": "AI Trainer - Doctors - Japan"
   },
   "greenhouse:prolificacademicltd:5042310101": {
     "company": "Prolific",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "pay_unlisted",
     "title": "AI Trainer - Physicians - Japan"
   },
   "greenhouse:prolificacademicltd:5042311101": {
     "company": "Prolific",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "pay_unlisted",
     "title": "AI Trainer - Internal Medicine Physicians"
   },
   "greenhouse:prolificacademicltd:5042313101": {
     "company": "Prolific",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "pay_unlisted",
     "title": "AI Trainer - Internal Medicine Doctor - Japan"
   },
   "greenhouse:prolificacademicltd:5042314101": {
     "company": "Prolific",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "pay_unlisted",
     "title": "AI Trainer - Primary Care Physicians - Japan"
   },
   "greenhouse:prolificacademicltd:5042315101": {
     "company": "Prolific",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "pay_unlisted",
     "title": "AI Trainer - Primary Care Doctors - Japan"
   },
   "greenhouse:prolificacademicltd:5042465101": {
     "company": "Prolific",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "pay_unlisted",
     "title": "Psychiatrist - AI Training - Indonesia"
+  },
+  "greenhouse:prolificacademicltd:5057049101": {
+    "company": "Prolific",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "status": "qualified",
+    "title": "AI Training - Doctors who hold an advanced degree in non-medical field"
+  },
+  "greenhouse:prolificacademicltd:5057137101": {
+    "company": "Prolific",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "status": "qualified",
+    "title": "AI Training - Physicians who hold an advanced degree in non-medical field"
   },
   "greenhouse:scaleai:4591782005": {
     "company": "Scale AI",
     "first_seen": "2026-11-04",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "pay_unlisted",
     "title": "Medical Fellow - Human Frontier Collective"
   },
@@ -2347,21 +2361,21 @@
   "page:www.careers-page.com:24mag:remotefamilymedicinephysicianmd100120hour": {
     "company": "24-MAG",
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Remote | Family Medicine Physician (MD) — $100–$120/hour"
   },
   "page:www.careers-page.com:24mag:remotehospitalistphysician100120hour": {
     "company": "24-MAG",
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Remote | Hospitalist Physician — $100–$120/hour"
   },
   "page:www.careers-page.com:24mag:remotehospitalistphysician70115hour": {
     "company": "24-MAG",
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Remote | Hospitalist Physician — $70–$115/hour"
   },
@@ -2540,17 +2554,24 @@
     "status": "pay_unlisted",
     "title": "Clinical & Health Specialist (English)"
   },
+  "page:www.opentrain.ai:opentrainai:criticalcarephysicianintensivistenglish": {
+    "company": "OpenTrain AI",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "status": "qualified",
+    "title": "Critical Care Physician (Intensivist) (English)"
+  },
   "page:www.opentrain.ai:opentrainai:dermatologistaievaluationexpertenglish": {
     "company": "OpenTrain AI",
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Dermatologist AI Evaluation Expert (English)"
   },
   "page:www.opentrain.ai:opentrainai:dermatologistdermatologyaievaluationexpert": {
     "company": "OpenTrain AI",
     "first_seen": "2026-11-25",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Dermatologist Dermatology AI Evaluation Expert"
   },
@@ -2634,7 +2655,7 @@
   "page:www.opentrain.ai:opentrainai:endocrinologistclinicalaireview": {
     "company": "OpenTrain AI",
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Endocrinologist Clinical AI Review"
   },
@@ -2662,7 +2683,7 @@
   "page:www.opentrain.ai:opentrainai:gastroenterologistaimodelevaluator": {
     "company": "OpenTrain AI",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Gastroenterologist AI Model Evaluator"
   },
@@ -2690,9 +2711,16 @@
   "page:www.opentrain.ai:opentrainai:generalsurgeonaievaluationexpert": {
     "company": "OpenTrain AI",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "General Surgeon AI Evaluation Expert"
+  },
+  "page:www.opentrain.ai:opentrainai:generalsurgeonenglishaievaluationexpert": {
+    "company": "OpenTrain AI",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "status": "qualified",
+    "title": "General Surgeon (English) AI Evaluation Expert"
   },
   "page:www.opentrain.ai:opentrainai:heartfailureandtransplantcardiologist": {
     "company": "OpenTrain AI",
@@ -2792,10 +2820,17 @@
     "status": "qualified",
     "title": "Hematology Physician Clinical Documentation Reviewer"
   },
+  "page:www.opentrain.ai:opentrainai:hematologyphysicianmedicalaireviewer": {
+    "company": "OpenTrain AI",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "status": "qualified",
+    "title": "Hematology Physician Medical AI Reviewer"
+  },
   "page:www.opentrain.ai:opentrainai:infectiousdiseasephysicianaiclinicalreviewer": {
     "company": "OpenTrain AI",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Infectious Disease Physician AI Clinical Reviewer"
   },
@@ -2904,6 +2939,13 @@
     "status": "pay_unlisted",
     "title": "Medical Doctors (US) Product Testing"
   },
+  "page:www.opentrain.ai:opentrainai:medicalexpertdermatology": {
+    "company": "OpenTrain AI",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "status": "pay_unlisted",
+    "title": "Medical Expert Dermatology"
+  },
   "page:www.opentrain.ai:opentrainai:medicalexpertdermatologyaitraining": {
     "company": "OpenTrain AI",
     "first_seen": "2026-11-14",
@@ -2963,7 +3005,7 @@
   "page:www.opentrain.ai:opentrainai:nephrologistnephrologyaievaluationexpert": {
     "company": "OpenTrain AI",
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Nephrologist, Nephrology AI Evaluation Expert"
   },
@@ -3005,7 +3047,7 @@
   "page:www.opentrain.ai:opentrainai:ophthalmologistaievaluationexpertenglish": {
     "company": "OpenTrain AI",
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Ophthalmologist AI Evaluation Expert (English)"
   },
@@ -3019,7 +3061,7 @@
   "page:www.opentrain.ai:opentrainai:pathologistaievaluationexpert": {
     "company": "OpenTrain AI",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Pathologist AI Evaluation Expert"
   },
@@ -3040,7 +3082,7 @@
   "page:www.opentrain.ai:opentrainai:physicianexpertpanelaitrainingroleenglish": {
     "company": "OpenTrain AI",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Physician Expert Panel AI Training Role (English)"
   },
@@ -3124,7 +3166,7 @@
   "page:www.opentrain.ai:opentrainai:psychiatristpsychiatricdocumentationaievaluator": {
     "company": "OpenTrain AI",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Psychiatrist, Psychiatric Documentation AI Evaluator"
   },
@@ -3159,7 +3201,7 @@
   "page:www.opentrain.ai:opentrainai:radiationoncologistaidatareviewexpert": {
     "company": "OpenTrain AI",
     "first_seen": "2026-11-25",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Radiation Oncologist AI Data Review Expert"
   },
@@ -3226,12 +3268,26 @@
     "status": "pay_unlisted",
     "title": "US Medical Expert Dermatology AI Review"
   },
+  "page:www.opentrain.ai:opentrainaimedicaljobs:medicaldoctorphysicianmexicoonly": {
+    "company": "OpenTrain AI (medical jobs)",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "status": "qualified",
+    "title": "Medical Doctor / Physician (Mexico Only)"
+  },
   "page:www.opentrain.ai:opentrainaimedicaljobs:preventivecardiologistenglish": {
     "company": "OpenTrain AI (medical jobs)",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-24",
     "status": "qualified",
     "title": "Preventive Cardiologist (English)"
+  },
+  "page:www.opentrain.ai:opentrainaimedicaljobs:psychiatristpsychiatricaievaluationexpert": {
+    "company": "OpenTrain AI (medical jobs)",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "status": "qualified",
+    "title": "Psychiatrist, Psychiatric AI Evaluation Expert"
   },
   "workable:toloka-ai:010AB12096": {
     "company": "Toloka AI",
