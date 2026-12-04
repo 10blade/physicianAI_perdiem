@@ -1,15 +1,15 @@
 {
   "Abridge": {
     "board": "ashby:abridge",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "AfterQuery": {
     "board": "ashby:afterquery",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Akido Labs": {
     "board": "greenhouse:akidolabs",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Alignerr": {
     "board": null,
@@ -17,11 +17,11 @@
   },
   "Ambience Healthcare": {
     "board": "ashby:ambiencehealthcare",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Atropos Health": {
     "board": "ashby:atroposhealth",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Centaur Labs": {
     "board": null,
@@ -33,15 +33,15 @@
   },
   "Commure": {
     "board": "ashby:commure",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Corti": {
     "board": "ashby:corti",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Counsel Health": {
     "board": "ashby:counsel",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "DeepScribe": {
     "board": null,
@@ -49,15 +49,15 @@
   },
   "Doctronic": {
     "board": "ashby:doctronic",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Doximity": {
     "board": "greenhouse:doximity",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Freed": {
     "board": "ashby:freed",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Function Health": {
     "board": null,
@@ -65,7 +65,7 @@
   },
   "Handshake": {
     "board": "ashby:handshake",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Heidi Health": {
     "board": null,
@@ -77,23 +77,23 @@
   },
   "Infinitus Systems": {
     "board": "ashby:infinitus",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Labelbox": {
     "board": "greenhouse:labelbox",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Mendel AI": {
     "board": "smartrecruiters:mendelai",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Mercor": {
     "board": "ashby:mercor",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Nabla": {
     "board": "ashby:nabla",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Navina": {
     "board": null,
@@ -101,11 +101,11 @@
   },
   "Notable Health": {
     "board": "ashby:notable",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "OpenEvidence": {
-    "board": "ashby:openevidence",
-    "checked": "2026-11-04"
+    "board": null,
+    "checked": "2026-12-04"
   },
   "Pareto AI": {
     "board": null,
@@ -113,15 +113,15 @@
   },
   "PathAI": {
     "board": "greenhouse:pathai",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Rad AI": {
     "board": "ashby:radai",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Regard": {
     "board": "ashby:regard",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Sepal AI": {
     "board": null,
@@ -129,19 +129,19 @@
   },
   "Snorkel AI": {
     "board": "greenhouse:snorkelai",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Suki": {
     "board": "greenhouse:suki",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "SuperAnnotate": {
     "board": "lever:superannotate",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Surge AI": {
     "board": "ashby:surge-ai",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Tempus": {
     "board": null,
@@ -149,11 +149,11 @@
   },
   "Truveta": {
     "board": "greenhouse:truveta",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Turing": {
     "board": "greenhouse:turing",
-    "checked": "2026-11-04"
+    "checked": "2026-12-04"
   },
   "Viz.ai": {
     "board": null,
