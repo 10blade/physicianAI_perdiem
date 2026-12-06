@@ -1,10 +1,10 @@
 # Sources searched
 
-Run of 2026-12-05 19:25 UTC. "Matches" counts physician postings that made the report (before repeats across sources and locations are merged).
+Run of 2026-12-06 19:24 UTC. "Matches" counts physician postings that made the report (before repeats across sources and locations are merged).
 
 | Source | Board or page | Status | Postings | Matches | Note |
 |---|---|---|---|---|---|
-| 24-MAG (careers page) | https://www.careers-page.com/24-mag | ✅ ok | 3 | 3 | 3 physician-looking links, 3 opened |
+| 24-MAG (careers page) | https://www.careers-page.com/24-mag | ✅ ok | 1 | 1 | 1 physician-looking links, 1 opened |
 | Abridge | ashby:abridge | ✅ ok | 35 | 0 | auto-detected |
 | AfterQuery | ashby:afterquery | ✅ ok | 42 | 0 | auto-detected |
 | Akido Labs | greenhouse:akidolabs | ✅ ok | 34 | 0 | auto-detected |
@@ -32,7 +32,7 @@ Run of 2026-12-05 19:25 UTC. "Matches" counts physician postings that made the r
 | K Health | greenhouse:khealthcareers | ✅ ok | 14 | 0 |  |
 | Labelbox | greenhouse:labelbox | ✅ ok | 14 | 0 | auto-detected |
 | Mendel AI | smartrecruiters:mendelai | ✅ ok | 1 | 0 | auto-detected |
-| Mercor | ashby:mercor | ✅ ok | 102 | 0 | auto-detected |
+| Mercor | ashby:mercor | ✅ ok | 103 | 0 | auto-detected |
 | Nabla | ashby:nabla | ✅ ok | 9 | 0 | auto-detected |
 | Navina | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-02) |
 | Notable Health | ashby:notable | ✅ ok | 9 | 0 | auto-detected |

@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-05T19:25:13Z",
+  "updated": "2026-12-06T19:24:57Z",
   "min_hourly_usd": 100.0,
   "pay_rule": "top",
   "partial_run": false,
   "counts": {
-    "qualified": 34,
+    "qualified": 32,
     "pay_unlisted": 12,
-    "new_qualified": 2,
-    "new_pay_unlisted": 1,
+    "new_qualified": 1,
+    "new_pay_unlisted": 0,
     "sources_ok": 38,
     "sources_failed": 1,
-    "postings_scanned": 11773
+    "postings_scanned": 11772
   },
   "jobs": [
     {
@@ -379,7 +379,7 @@
       "remote": true,
       "posted": "2026-11-30",
       "first_seen": "2026-12-05",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -626,66 +626,6 @@
       ]
     },
     {
-      "company": "24-MAG",
-      "title": "Remote | Family Medicine Physician (MD) — $100–$120/hour",
-      "url": "https://www.careers-page.com/24-mag/job/V676VRWR",
-      "status": "qualified",
-      "pay": "$100–$120/hr",
-      "pay_min_hourly": 100.0,
-      "pay_max_hourly": 120.0,
-      "pay_basis": "hour",
-      "pay_quote": "$100-$120/hour",
-      "employment_type": "OTHER",
-      "location": "New York, United States",
-      "listings": 1,
-      "remote": null,
-      "posted": "2026-10-23",
-      "first_seen": "2026-11-05",
-      "new": false,
-      "category": "Recruiter",
-      "source": "page:www.careers-page.com",
-      "via": "",
-      "physician_terms": [
-        "Physician",
-        "MD",
-        "Family Medicine",
-        "Medicine",
-        "Physicians",
-        "Medical Doctor",
-        "medical licensure",
-        "patient care"
-      ]
-    },
-    {
-      "company": "24-MAG",
-      "title": "Remote | Hospitalist Physician — $100–$120/hour",
-      "url": "https://www.careers-page.com/24-mag/job/63839YWR",
-      "status": "qualified",
-      "pay": "$100–$120/hr",
-      "pay_min_hourly": 100.0,
-      "pay_max_hourly": 120.0,
-      "pay_basis": "hour",
-      "pay_quote": "$100-$120/hour",
-      "employment_type": "OTHER",
-      "location": "New York, United States",
-      "listings": 1,
-      "remote": null,
-      "posted": "2026-10-23",
-      "first_seen": "2026-11-05",
-      "new": false,
-      "category": "Recruiter",
-      "source": "page:www.careers-page.com",
-      "via": "",
-      "physician_terms": [
-        "Physician",
-        "Hospitalist",
-        "Physicians",
-        "MD",
-        "MD or DO",
-        "patient care"
-      ]
-    },
-    {
       "company": "Invisible / Meridial",
       "title": "Medical Doctor (UK) - Freelance AI Trainer Project",
       "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4687929101",
@@ -858,30 +798,30 @@
     },
     {
       "company": "24-MAG",
-      "title": "Remote | Hospitalist Physician — $70–$115/hour",
-      "url": "https://www.careers-page.com/24-mag/job/7X7X9343",
+      "title": "Remote | Inpatient Care Physician (MD/DO) — $100–$115/hour",
+      "url": "https://www.careers-page.com/24-mag/job/8XR665WR",
       "status": "qualified",
-      "pay": "$70–$115/hr",
-      "pay_min_hourly": 70.0,
+      "pay": "$100–$115/hr",
+      "pay_min_hourly": 100.0,
       "pay_max_hourly": 115.0,
       "pay_basis": "hour",
-      "pay_quote": "$70-$115/hour",
+      "pay_quote": "$100-$115/hour",
       "employment_type": "OTHER",
       "location": "New York, United States",
       "listings": 1,
       "remote": null,
-      "posted": "2026-10-23",
-      "first_seen": "2026-11-05",
-      "new": false,
+      "posted": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "new": true,
       "category": "Recruiter",
       "source": "page:www.careers-page.com",
       "via": "",
       "physician_terms": [
         "Physician",
-        "Hospitalist",
-        "Physicians",
         "MD",
-        "MD or DO"
+        "MD/DO",
+        "Physicians",
+        "hospital medicine"
       ]
     },
     {
@@ -900,7 +840,7 @@
       "remote": true,
       "posted": "2026-12-02",
       "first_seen": "2026-12-05",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -935,36 +875,6 @@
       "via": "",
       "physician_terms": [
         "Psychiatrist"
-      ]
-    },
-    {
-      "company": "OpenTrain AI",
-      "title": "Medicine Practitioner (Primary Care)",
-      "url": "https://www.opentrain.ai/jobs/primary-care-physician-ai-case-reviewer--cmx9hs8ob000008jtxldej8ua/",
-      "status": "pay_unlisted",
-      "pay": "",
-      "pay_min_hourly": null,
-      "pay_max_hourly": null,
-      "pay_basis": "",
-      "pay_quote": "",
-      "employment_type": "CONTRACTOR, PART_TIME",
-      "location": "Remote (United States)",
-      "listings": 1,
-      "remote": true,
-      "posted": "2026-12-04",
-      "first_seen": "2026-12-05",
-      "new": true,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Primary Care",
-        "Medicine",
-        "physician",
-        "residency",
-        "MD",
-        "MD or DO",
-        "primary care"
       ]
     },
     {
@@ -1502,6 +1412,36 @@
         "MBBS",
         "MD",
         "dermatology"
+      ]
+    },
+    {
+      "company": "OpenTrain AI",
+      "title": "Medicine Practitioner (Primary Care)",
+      "url": "https://www.opentrain.ai/jobs/primary-care-physician-ai-case-reviewer--cmx9hs8ob000008jtxldej8ua/",
+      "status": "pay_unlisted",
+      "pay": "",
+      "pay_min_hourly": null,
+      "pay_max_hourly": null,
+      "pay_basis": "",
+      "pay_quote": "",
+      "employment_type": "CONTRACTOR, PART_TIME",
+      "location": "Remote (United States)",
+      "listings": 1,
+      "remote": true,
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "new": false,
+      "category": "AI expert platform",
+      "source": "page:www.opentrain.ai",
+      "via": "",
+      "physician_terms": [
+        "Primary Care",
+        "Medicine",
+        "physician",
+        "residency",
+        "MD",
+        "MD or DO",
+        "primary care"
       ]
     },
     {
