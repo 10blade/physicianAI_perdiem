@@ -2298,7 +2298,7 @@
   "page:turing.betterteam.com:turing:remotedermatologist": {
     "company": "Turing",
     "first_seen": "2026-11-05",
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-12-08",
     "status": "qualified",
     "title": "Remote Dermatologist"
   },
@@ -2594,7 +2594,7 @@
     "first_seen": "2026-11-25",
     "last_seen": "2026-12-08",
     "status": "qualified",
-    "title": "Dermatologist Dermatology AI Evaluation Expert"
+    "title": "Dermatologist, Dermatology AI Evaluation Expert"
   },
   "page:www.opentrain.ai:opentrainai:dermatologymedicalaievaluationexpert": {
     "company": "OpenTrain AI",
@@ -2706,7 +2706,7 @@
     "first_seen": "2026-11-24",
     "last_seen": "2026-12-08",
     "status": "qualified",
-    "title": "Gastroenterologist AI Model Evaluator"
+    "title": "Gastroenterologist, AI Model Evaluator"
   },
   "page:www.opentrain.ai:opentrainai:gastroenterologisthepatologistaievaluationexpert": {
     "company": "OpenTrain AI",
@@ -2847,6 +2847,13 @@
     "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Hematology Physician Medical AI Reviewer"
+  },
+  "page:www.opentrain.ai:opentrainai:hospitalistphysicianlocumtenensaievaluator": {
+    "company": "OpenTrain AI",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "status": "qualified",
+    "title": "Hospitalist Physician Locum Tenens AI Evaluator"
   },
   "page:www.opentrain.ai:opentrainai:infectiousdiseasephysician": {
     "company": "OpenTrain AI",
@@ -3114,6 +3121,13 @@
     "status": "qualified",
     "title": "Pathologist AI Evaluation Expert"
   },
+  "page:www.opentrain.ai:opentrainai:pathologistmedicaldataannotationexpert": {
+    "company": "OpenTrain AI",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "status": "qualified",
+    "title": "Pathologist Medical Data Annotation Expert"
+  },
   "page:www.opentrain.ai:opentrainai:pediatrichematologyoncologyclinicaldocumentationreviewer": {
     "company": "OpenTrain AI",
     "first_seen": "2026-11-22",
@@ -3169,6 +3183,13 @@
     "last_seen": "2026-11-22",
     "status": "qualified",
     "title": "Preventive Cardiology AI Trainer"
+  },
+  "page:www.opentrain.ai:opentrainai:primarycarephysicianaireviewermedicinepractitioner": {
+    "company": "OpenTrain AI",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "status": "pay_unlisted",
+    "title": "Primary Care Physician AI Reviewer (Medicine Practitioner)"
   },
   "page:www.opentrain.ai:opentrainai:psychiatristaidocumentationevaluationexpert": {
     "company": "OpenTrain AI",
@@ -3252,7 +3273,7 @@
     "first_seen": "2026-11-25",
     "last_seen": "2026-12-08",
     "status": "qualified",
-    "title": "Radiation Oncologist AI Data Review Expert"
+    "title": "Radiation Oncologist, AI Data Review Expert"
   },
   "page:www.opentrain.ai:opentrainai:radiationoncologistaievaluationexpert": {
     "company": "OpenTrain AI",
@@ -3337,6 +3358,20 @@
     "last_seen": "2026-12-03",
     "status": "qualified",
     "title": "Medical Doctor / Physician (Mexico Only)"
+  },
+  "page:www.opentrain.ai:opentrainaimedicaljobs:medicalexpertdermatology": {
+    "company": "OpenTrain AI (medical jobs)",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "status": "pay_unlisted",
+    "title": "Medical Expert (Dermatology)"
+  },
+  "page:www.opentrain.ai:opentrainaimedicaljobs:pathologistaievaluationexpert": {
+    "company": "OpenTrain AI (medical jobs)",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "status": "qualified",
+    "title": "Pathologist AI Evaluation Expert"
   },
   "page:www.opentrain.ai:opentrainaimedicaljobs:preventivecardiologistenglish": {
     "company": "OpenTrain AI (medical jobs)",
