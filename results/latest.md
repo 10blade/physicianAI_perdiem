@@ -1,12 +1,13 @@
 # Physician AI tasks paying $100+/hr
 
-Updated **2026-12-06 19:24 UTC** · 38 of 53 sources searched · 11,772 postings scanned
+Updated **2026-12-08 00:37 UTC** · 38 of 53 sources searched · 11,811 postings scanned
 
 ## ✅ Pays $100/hr or more — 32 roles
 
 |  | Company | Role | Pay | Type | Location | Posted |
 |---|---|---|---|---|---|---|
 |  | OpenTrain AI | [Gastroenterologist AI Model Evaluator](https://www.opentrain.ai/jobs/gastroenterology-ai-model-evaluator--cmwtwlfjc001808l01wqh7l21/) | up to $300/hr | CONTRACTOR | Remote (United States) | 2026-11-23 |
+| 🆕 | Turing | [Remote Medical Experts](https://turing.betterteam.com/remote-medical-experts) | $200–$300/hr | CONTRACTOR | Remote (Seattle, Washington, US) | 2026-12-07 |
 |  | OpenTrain AI | [General Surgeon AI Evaluation Expert](https://www.opentrain.ai/jobs/general-surgery-ai-evaluation-expert--cmwtwlfnb001a08l0rmw694h0/) | up to $250/hr | CONTRACTOR | Remote (United States) | 2026-11-23 |
 |  | OpenTrain AI | [Dermatologist Dermatology AI Evaluation Expert](https://www.opentrain.ai/jobs/dermatology-ai-evaluation-expert--cmwvigxij001j08jyqgfjpath/) | up to $225/hr | CONTRACTOR | Remote (United States) | 2026-11-25 |
 |  | OpenTrain AI | [Pathologist AI Evaluation Expert](https://www.opentrain.ai/jobs/pathology-ai-evaluation-expert--cmwtwlfdq001608l0xv9yw8xo/) | up to $200/hr | CONTRACTOR | Remote (United States) | 2026-11-23 |
@@ -35,7 +36,6 @@ Updated **2026-12-06 19:24 UTC** · 38 of 53 sources searched · 11,772 postings
 |  | OpenTrain AI | [Otolaryngologist (ENT Physician) AI Clinical Reviewer](https://www.opentrain.ai/jobs/otolaryngology-ai-clinical-reviewer--cmx9ap410000308ju1f5jn4o2/) | $80–$120/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-04 |
 |  | OpenTrain AI | [Physician Expert Panel AI Training Role (English)](https://www.opentrain.ai/jobs/physician-ai-training-expert--cmx19beps000s08jsvmi58wwi/) | $80–$120/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-11-29 |
 |  | OpenTrain AI | [Rheumatologist Clinical AI Evaluation](https://www.opentrain.ai/jobs/rheumatology-ai-training-expert--cmx9b52d8000507l5ume7ihes/) | $80–$120/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-04 |
-| 🆕 | 24-MAG | [Remote \| Inpatient Care Physician (MD/DO) — $100–$115/hour](https://www.careers-page.com/24-mag/job/8XR665WR) | $100–$115/hr | OTHER | New York, United States | 2026-12-06 |
 |  | OpenTrain AI | [Critical Care Physician (Intensivist)](https://www.opentrain.ai/jobs/critical-care-physician-ai-evaluation-expert--cmx6obm9k000507ju8zgayfai/) | $80–$100/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-02 |
 |  | OpenTrain AI (medical jobs) | [Psychiatrist, Psychiatric Documentation AI Evaluator](https://www.opentrain.ai/jobs/psychiatric-documentation-ai-evaluation-expert--cmwtfy0pl004t08lbmhs1lzf7/) | $80–$100/hr | flexible |  | — |
 

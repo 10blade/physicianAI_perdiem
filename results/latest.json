@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:24:57Z",
+  "updated": "2026-12-08T00:37:57Z",
   "min_hourly_usd": 100.0,
   "pay_rule": "top",
   "partial_run": false,
@@ -10,7 +10,7 @@
     "new_pay_unlisted": 0,
     "sources_ok": 38,
     "sources_failed": 1,
-    "postings_scanned": 11772
+    "postings_scanned": 11811
   },
   "jobs": [
     {
@@ -39,6 +39,37 @@
         "residency",
         "MD",
         "gastroenterology"
+      ]
+    },
+    {
+      "company": "Turing",
+      "title": "Remote Medical Experts",
+      "url": "https://turing.betterteam.com/remote-medical-experts",
+      "status": "qualified",
+      "pay": "$200–$300/hr",
+      "pay_min_hourly": 200.0,
+      "pay_max_hourly": 300.0,
+      "pay_basis": "hour",
+      "pay_quote": "200–300 USD per hour",
+      "employment_type": "CONTRACTOR",
+      "location": "Remote (Seattle, Washington, US)",
+      "listings": 1,
+      "remote": true,
+      "posted": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "new": true,
+      "category": "AI expert platform",
+      "source": "page:turing.betterteam.com",
+      "via": "",
+      "physician_terms": [
+        "Medical Experts",
+        "Medical",
+        "Physician",
+        "Medical Doctors",
+        "residency",
+        "MBBS",
+        "MD",
+        "clinicians"
       ]
     },
     {
@@ -794,34 +825,6 @@
         "Rheumatologist",
         "Clinical",
         "rheumatology"
-      ]
-    },
-    {
-      "company": "24-MAG",
-      "title": "Remote | Inpatient Care Physician (MD/DO) — $100–$115/hour",
-      "url": "https://www.careers-page.com/24-mag/job/8XR665WR",
-      "status": "qualified",
-      "pay": "$100–$115/hr",
-      "pay_min_hourly": 100.0,
-      "pay_max_hourly": 115.0,
-      "pay_basis": "hour",
-      "pay_quote": "$100-$115/hour",
-      "employment_type": "OTHER",
-      "location": "New York, United States",
-      "listings": 1,
-      "remote": null,
-      "posted": "2026-12-06",
-      "first_seen": "2026-12-06",
-      "new": true,
-      "category": "Recruiter",
-      "source": "page:www.careers-page.com",
-      "via": "",
-      "physician_terms": [
-        "Physician",
-        "MD",
-        "MD/DO",
-        "Physicians",
-        "hospital medicine"
       ]
     },
     {
