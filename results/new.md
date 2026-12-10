@@ -1,16 +1,13 @@
-## 3 new physician AI task(s) paying $100+/hr
+## 7 new physician AI task(s) paying $100+/hr
 
 |  | Company | Role | Pay | Type | Location | Posted |
 |---|---|---|---|---|---|---|
-| 🆕 | OpenTrain AI (medical jobs) | [Pathologist AI Evaluation Expert](https://www.opentrain.ai/jobs/pathology-ai-evaluation-expert--cmwtwlfdq001608l0xv9yw8xo/) | up to $200/hr | flexible |  | — |
-| 🆕 | OpenTrain AI | [Hospitalist Physician Locum Tenens AI Evaluator](https://www.opentrain.ai/jobs/hospitalist-physician-ai-medical-content-evaluator--cmxemg36k005j08jqc151phae/) | $100–$120/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-08 |
-| 🆕 | OpenTrain AI | [Pathologist Medical Data Annotation Expert](https://www.opentrain.ai/jobs/pathology-data-annotation-expert--cmxenjdqt009o08jvrnez5inf/) | $80–$100/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-08 |
-
-### Also new: 2 flexible physician role(s) with no posted pay
-
-|  | Company | Role | Type | Location | Posted |
-|---|---|---|---|---|---|
-| 🆕 | OpenTrain AI | [Primary Care Physician AI Reviewer (Medicine Practitioner)](https://www.opentrain.ai/jobs/primary-care-physician-ai-case-reviewer--cmx9hs8ob000008jtxldej8ua/) | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-04 |
-| 🆕 | OpenTrain AI (medical jobs) | [Medical Expert (Dermatology)](https://www.opentrain.ai/jobs/dermatology-medical-ai-evaluation-expert--cmwtpg69200d108kzw7on4hwb/) | flexible |  | — |
+| 🆕 | OpenTrain AI | [Cardiologist (Cardiology AI Content Review)](https://www.opentrain.ai/jobs/cardiology-ai-clinical-reviewer--cmxgofier005s07jm2b428is2/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
+| 🆕 | OpenTrain AI | [Medicine Practitioner, Primary Care AI Case Reviewer](https://www.opentrain.ai/jobs/primary-care-physician-ai-case-reviewer--cmx9hs8ob000008jtxldej8ua/) | $150/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-04 |
+| 🆕 | OpenTrain AI | [Neurologist, Neurology AI Evaluation Expert (English)](https://www.opentrain.ai/jobs/neurology-ai-evaluation-expert--cmxgpj6ye000f08l1j9tv7lbi/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
+| 🆕 | OpenTrain AI | [Ophthalmologist AI Evaluation Expert](https://www.opentrain.ai/jobs/ophthalmology-ai-evaluation-expert--cmx17o4pa00ds08kz1ekx8thj/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-11-29 |
+| 🆕 | OpenTrain AI | [Pediatrician AI Training Reviewer](https://www.opentrain.ai/jobs/pediatrician-ai-training-reviewer--cmxgoyyy2008k08jmz6rkv68c/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
+| 🆕 | OpenTrain AI | [Family Medicine Hospitalist (English)](https://www.opentrain.ai/jobs/family-medicine-hospitalist--cmxfecnyc008o08jxq4co483l/) | $80–$115/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
+| 🆕 | OpenTrain AI | [Internal Medicine Hospitalist AI Training Reviewer](https://www.opentrain.ai/jobs/internal-medicine-hospitalist-ai-training-reviewer--cmxfecnj2008d08jxbe56qaw6/) | $80–$115/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
 
 Full list: [results/latest.md](https://github.com/10blade/physicianAI_perdiem/blob/main/results/latest.md)
