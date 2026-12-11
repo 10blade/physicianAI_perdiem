@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-10T01:36:35Z",
+  "updated": "2026-12-11T04:32:02Z",
   "min_hourly_usd": 100.0,
   "pay_rule": "top",
   "partial_run": false,
   "counts": {
-    "qualified": 34,
+    "qualified": 35,
     "pay_unlisted": 11,
-    "new_qualified": 7,
-    "new_pay_unlisted": 0,
+    "new_qualified": 2,
+    "new_pay_unlisted": 1,
     "sources_ok": 38,
     "sources_failed": 1,
-    "postings_scanned": 12093
+    "postings_scanned": 12131
   },
   "jobs": [
     {
       "company": "Turing",
       "title": "Remote Dermatologist",
-      "url": "https://turing.betterteam.com/remote-dermatologist-21",
+      "url": "https://turing.betterteam.com/remote-dermatologist-23",
       "status": "qualified",
       "pay": "$200–$300/hr",
       "pay_min_hourly": 200.0,
@@ -27,7 +27,7 @@
       "location": "Remote (Seattle, Washington, US)",
       "listings": 1,
       "remote": true,
-      "posted": "2026-12-08",
+      "posted": "2026-12-10",
       "first_seen": "2026-11-05",
       "new": false,
       "category": "AI expert platform",
@@ -46,7 +46,7 @@
     {
       "company": "Turing",
       "title": "Remote Medical Experts",
-      "url": "https://turing.betterteam.com/remote-medical-experts",
+      "url": "https://turing.betterteam.com/remote-medical-experts-2",
       "status": "qualified",
       "pay": "$200–$300/hr",
       "pay_min_hourly": 200.0,
@@ -57,7 +57,7 @@
       "location": "Remote (Seattle, Washington, US)",
       "listings": 1,
       "remote": true,
-      "posted": "2026-12-07",
+      "posted": "2026-12-10",
       "first_seen": "2026-12-08",
       "new": false,
       "category": "AI expert platform",
@@ -206,6 +206,37 @@
     },
     {
       "company": "OpenTrain AI",
+      "title": "Medical Expert, Dermatology",
+      "url": "https://www.opentrain.ai/jobs/medical-expert-dermatology--cmx3pfrzw003y08i901fxifpx/",
+      "status": "qualified",
+      "pay": "$170/hr",
+      "pay_min_hourly": 170.0,
+      "pay_max_hourly": 170.0,
+      "pay_basis": "hour",
+      "pay_quote": "170–170 USD per hour; $170 per hour",
+      "employment_type": "CONTRACTOR, PART_TIME",
+      "location": "Remote (United States)",
+      "listings": 1,
+      "remote": true,
+      "posted": "2026-11-30",
+      "first_seen": "2026-12-03",
+      "new": true,
+      "category": "AI expert platform",
+      "source": "page:www.opentrain.ai",
+      "via": "",
+      "physician_terms": [
+        "Dermatology",
+        "Medical Expert",
+        "Medical",
+        "medical licensure",
+        "residency",
+        "MBBS",
+        "MD",
+        "dermatology"
+      ]
+    },
+    {
+      "company": "OpenTrain AI",
       "title": "Cardiologist (Cardiology AI Content Review)",
       "url": "https://www.opentrain.ai/jobs/cardiology-ai-clinical-reviewer--cmxgofier005s07jm2b428is2/",
       "status": "qualified",
@@ -220,7 +251,7 @@
       "remote": true,
       "posted": "2026-12-09",
       "first_seen": "2026-12-10",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -228,33 +259,6 @@
         "Cardiologist",
         "Cardiology",
         "cardiology",
-        "clinical practice"
-      ]
-    },
-    {
-      "company": "OpenTrain AI",
-      "title": "Dermatologist AI Evaluation Expert (English)",
-      "url": "https://www.opentrain.ai/jobs/dermatology-ai-evaluation-expert--cmx175lbp00dp08k2mmkt97dc/",
-      "status": "qualified",
-      "pay": "$100–$150/hr",
-      "pay_min_hourly": 100.0,
-      "pay_max_hourly": 150.0,
-      "pay_basis": "hour",
-      "pay_quote": "100–150 USD per hour; $100 to $150 per hour",
-      "employment_type": "CONTRACTOR, PART_TIME",
-      "location": "Remote (United Arab Emirates / Argentina / Austria / Bangladesh / Belgium / Bahrain / Brazil / Canada / Switzerland / Chile / Colombia / Germany / Denmark / Algeria / Egypt / Spain / France / United Kingdom / Ghana / Greece / Indonesia / India / Italy / Jordan / Japan / Kenya / Kyrgyzstan / Kuwait / Kazakhstan / Lebanon / Sri Lanka / Morocco / Mexico / Malaysia / Nigeria / Netherlands / Oman / Peru / Philippines / Pakistan / Palestine / Portugal / Qatar / Saudi Arabia / Singapore / Thailand / Tunisia / Taiwan / United States / Uzbekistan / Vietnam / South Africa)",
-      "listings": 1,
-      "remote": true,
-      "posted": "2026-11-29",
-      "first_seen": "2026-11-29",
-      "new": false,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Dermatologist",
-        "residency",
-        "dermatology",
         "clinical practice"
       ]
     },
@@ -337,7 +341,7 @@
         "Infectious Disease",
         "residency",
         "infectious disease",
-        "clinical experience"
+        "clinical practice"
       ]
     },
     {
@@ -356,7 +360,7 @@
       "remote": true,
       "posted": "2026-12-04",
       "first_seen": "2026-12-10",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -414,7 +418,7 @@
       "remote": true,
       "posted": "2026-12-09",
       "first_seen": "2026-12-10",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -442,7 +446,7 @@
       "remote": true,
       "posted": "2026-11-29",
       "first_seen": "2026-12-10",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -469,7 +473,7 @@
       "remote": true,
       "posted": "2026-12-09",
       "first_seen": "2026-12-10",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -478,6 +482,30 @@
         "residency",
         "pediatrics",
         "clinical practice"
+      ]
+    },
+    {
+      "company": "OpenTrain AI (medical jobs)",
+      "title": "Dermatologist AI Evaluation Expert (English)",
+      "url": "https://www.opentrain.ai/jobs/dermatology-ai-evaluation-expert--cmx175lbp00dp08k2mmkt97dc/",
+      "status": "qualified",
+      "pay": "$100–$150/hr",
+      "pay_min_hourly": 100.0,
+      "pay_max_hourly": 150.0,
+      "pay_basis": "hour",
+      "pay_quote": "$100 to $150 per hour; $100-$150/hr",
+      "employment_type": "",
+      "location": "",
+      "listings": 1,
+      "remote": null,
+      "posted": "",
+      "first_seen": "2026-12-11",
+      "new": true,
+      "category": "AI expert platform",
+      "source": "page:www.opentrain.ai",
+      "via": "",
+      "physician_terms": [
+        "Dermatologist"
       ]
     },
     {
@@ -848,7 +876,7 @@
       "remote": true,
       "posted": "2026-12-09",
       "first_seen": "2026-12-10",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -876,7 +904,7 @@
       "remote": true,
       "posted": "2026-12-09",
       "first_seen": "2026-12-10",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -941,6 +969,31 @@
         "Pathologist",
         "Medical",
         "pathology"
+      ]
+    },
+    {
+      "company": "OpenTrain AI",
+      "title": "Orthopedic Coder for CDI Label Review",
+      "url": "https://www.opentrain.ai/jobs/orthopedic-coder-for-cdi-label-review--cmxevvg7b000007ianccdr6jm/",
+      "status": "pay_unlisted",
+      "pay": "",
+      "pay_min_hourly": null,
+      "pay_max_hourly": null,
+      "pay_basis": "",
+      "pay_quote": "",
+      "employment_type": "CONTRACTOR, PART_TIME",
+      "location": "Remote (Andorra / United Arab Emirates / Afghanistan / Antigua and Barbuda / Anguilla / Albania / Armenia / Angola / Antarctica / Argentina / American Samoa / Austria / Australia / Aruba / Åland Islands / Azerbaijan / Bosnia and Herzegovina / Barbados / Bangladesh / Belgium / Burkina Faso / Bulgaria / Bahrain / Burundi / Benin / Saint Barthélemy / Bermuda / Brunei / Bolivia / Bonaire, Sint Eustatius and Saba / Brazil / Bahamas / Bhutan / Bouvet Island / Botswana / Belarus / Belize / Canada / Cocos (Keeling) Islands / Congo (DRC) / Central African Republic / Congo (Republic) / Switzerland / Côte d’Ivoire / Cook Islands / Chile / Cameroon / China / Colombia / Costa Rica / Cuba / Cabo Verde / Curaçao / Christmas Island / Cyprus / Czechia / Germany / Djibouti / Denmark / Dominica / Dominican Republic / Algeria / Ecuador / Estonia / Egypt / Western Sahara / Eritrea / Spain / Ethiopia / Finland / Fiji / Falkland Islands (Malvinas) / Micronesia / Faroe Islands / France / Gabon / United Kingdom / Grenada / Georgia / French Guiana / Guernsey / Ghana / Gibraltar / Greenland / Gambia / Guinea / Guadeloupe / Equatorial Guinea / Greece / South Georgia and the South Sandwich Islands / Guatemala / Guam / Guinea-Bissau / Guyana / Hong Kong / Heard Island and McDonald Islands / Honduras / Croatia / Haiti / Hungary / Indonesia / Ireland / Israel / Isle of Man / India / British Indian Ocean Territory / Iraq / Iran / Iceland / Italy / Jersey / Jamaica / Jordan / Japan / Kenya / Kyrgyzstan / Cambodia / Kiribati / Comoros / Saint Kitts and Nevis / North Korea / South Korea / Kuwait / Cayman Islands / Kazakhstan / Laos / Lebanon / Saint Lucia / Liechtenstein / Sri Lanka / Liberia / Lesotho / Lithuania / Luxembourg / Latvia / Libya / Morocco / Monaco / Moldova / Montenegro / Saint Martin (French part) / Madagascar / Marshall Islands / North Macedonia / Mali / Myanmar / Mongolia / Macao / Northern Mariana Islands / Martinique / Mauritania / Montserrat / Malta / Mauritius / Maldives / Malawi / Mexico / Malaysia / Mozambique / Namibia / New Caledonia / Niger / Norfolk Island / Nigeria / Nicaragua / Netherlands / Norway / Nepal / Nauru / Niue / New Zealand / Oman / Panama / Peru / French Polynesia / Papua New Guinea / Philippines / Pakistan / Poland / Saint Pierre and Miquelon / Pitcairn / Puerto Rico / Palestine / Portugal / Palau / Paraguay / Qatar / Réunion / Romania / Serbia / Russia / Rwanda / Saudi Arabia / Solomon Islands / Seychelles / Sudan / Sweden / Singapore / Saint Helena, Ascension and Tristan da Cunha / Slovenia / Svalbard and Jan Mayen / Slovakia / Sierra Leone / San Marino / Senegal / Somalia / Suriname / South Sudan / Sao Tome and Principe / El Salvador / Sint Maarten (Dutch part) / Syria / Eswatini / Turks and Caicos Islands / Chad / French Southern Territories / Togo / Thailand / Tajikistan / Tokelau / Timor-Leste / Turkmenistan / Tunisia / Tonga / Türkiye / Trinidad and Tobago / Tuvalu / Taiwan / Tanzania / Ukraine / Uganda / United States Minor Outlying Islands / United States / Uruguay / Uzbekistan / Holy See / Saint Vincent and the Grenadines / Venezuela / Virgin Islands (British) / Virgin Islands (U.S.) / Vietnam / Vanuatu / Wallis and Futuna / Samoa / Yemen / Mayotte / South Africa / Zambia / Zimbabwe)",
+      "listings": 1,
+      "remote": true,
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-11",
+      "new": true,
+      "category": "AI expert platform",
+      "source": "page:www.opentrain.ai",
+      "via": "",
+      "physician_terms": [
+        "Orthopedic",
+        "orthopedic"
       ]
     },
     {
@@ -1092,7 +1145,7 @@
     },
     {
       "company": "Akido Labs",
-      "title": "Otolaryngologist (ENT) Physician, General Outpatient",
+      "title": "Otolaryngology (ENT) Physician, General Outpatient",
       "url": "https://job-boards.greenhouse.io/akidolabs/jobs/4733230006",
       "status": "salaried",
       "pay": "≈$192.31–$216.35/hr (annual rate)",
@@ -1112,7 +1165,7 @@
       "via": "",
       "physician_terms": [
         "Physician",
-        "Otolaryngologist",
+        "Otolaryngology",
         "physician",
         "Board certified",
         "Medical degree",
@@ -1363,7 +1416,7 @@
     },
     {
       "company": "K Health",
-      "title": "Weekdays | Primary Care Physician (FM/IM) | IMLC or NJ, NY, TX, WI, MN, IA | Remote",
+      "title": "Weekdays | Primary Care Physician (FM/IM) | IMLC or FL, NJ, NY, TX, WI, MN, IA | Remote",
       "url": "https://job-boards.greenhouse.io/khealthcareers/jobs/5677543004",
       "status": "salaried",
       "pay": "≈$120.19–$144.23/hr (annual rate)",
@@ -1447,37 +1500,6 @@
         "board-certified",
         "residency",
         "primary care"
-      ]
-    },
-    {
-      "company": "OpenTrain AI",
-      "title": "Medical Expert, Dermatology",
-      "url": "https://www.opentrain.ai/jobs/medical-expert-dermatology--cmx3pfrzw003y08i901fxifpx/",
-      "status": "pay_unlisted",
-      "pay": "",
-      "pay_min_hourly": null,
-      "pay_max_hourly": null,
-      "pay_basis": "",
-      "pay_quote": "",
-      "employment_type": "CONTRACTOR, PART_TIME",
-      "location": "Remote (United States)",
-      "listings": 1,
-      "remote": true,
-      "posted": "2026-11-30",
-      "first_seen": "2026-12-03",
-      "new": false,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Dermatology",
-        "Medical Expert",
-        "Medical",
-        "medical licensure",
-        "residency",
-        "MBBS",
-        "MD",
-        "dermatology"
       ]
     },
     {
