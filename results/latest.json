@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-11T04:32:02Z",
+  "updated": "2026-12-12T04:22:15Z",
   "min_hourly_usd": 100.0,
   "pay_rule": "top",
   "partial_run": false,
   "counts": {
     "qualified": 35,
     "pay_unlisted": 11,
-    "new_qualified": 2,
-    "new_pay_unlisted": 1,
+    "new_qualified": 0,
+    "new_pay_unlisted": 0,
     "sources_ok": 38,
     "sources_failed": 1,
-    "postings_scanned": 12131
+    "postings_scanned": 12082
   },
   "jobs": [
     {
@@ -220,7 +220,7 @@
       "remote": true,
       "posted": "2026-11-30",
       "first_seen": "2026-12-03",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -500,7 +500,7 @@
       "remote": null,
       "posted": "",
       "first_seen": "2026-12-11",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -969,31 +969,6 @@
         "Pathologist",
         "Medical",
         "pathology"
-      ]
-    },
-    {
-      "company": "OpenTrain AI",
-      "title": "Orthopedic Coder for CDI Label Review",
-      "url": "https://www.opentrain.ai/jobs/orthopedic-coder-for-cdi-label-review--cmxevvg7b000007ianccdr6jm/",
-      "status": "pay_unlisted",
-      "pay": "",
-      "pay_min_hourly": null,
-      "pay_max_hourly": null,
-      "pay_basis": "",
-      "pay_quote": "",
-      "employment_type": "CONTRACTOR, PART_TIME",
-      "location": "Remote (Andorra / United Arab Emirates / Afghanistan / Antigua and Barbuda / Anguilla / Albania / Armenia / Angola / Antarctica / Argentina / American Samoa / Austria / Australia / Aruba / Åland Islands / Azerbaijan / Bosnia and Herzegovina / Barbados / Bangladesh / Belgium / Burkina Faso / Bulgaria / Bahrain / Burundi / Benin / Saint Barthélemy / Bermuda / Brunei / Bolivia / Bonaire, Sint Eustatius and Saba / Brazil / Bahamas / Bhutan / Bouvet Island / Botswana / Belarus / Belize / Canada / Cocos (Keeling) Islands / Congo (DRC) / Central African Republic / Congo (Republic) / Switzerland / Côte d’Ivoire / Cook Islands / Chile / Cameroon / China / Colombia / Costa Rica / Cuba / Cabo Verde / Curaçao / Christmas Island / Cyprus / Czechia / Germany / Djibouti / Denmark / Dominica / Dominican Republic / Algeria / Ecuador / Estonia / Egypt / Western Sahara / Eritrea / Spain / Ethiopia / Finland / Fiji / Falkland Islands (Malvinas) / Micronesia / Faroe Islands / France / Gabon / United Kingdom / Grenada / Georgia / French Guiana / Guernsey / Ghana / Gibraltar / Greenland / Gambia / Guinea / Guadeloupe / Equatorial Guinea / Greece / South Georgia and the South Sandwich Islands / Guatemala / Guam / Guinea-Bissau / Guyana / Hong Kong / Heard Island and McDonald Islands / Honduras / Croatia / Haiti / Hungary / Indonesia / Ireland / Israel / Isle of Man / India / British Indian Ocean Territory / Iraq / Iran / Iceland / Italy / Jersey / Jamaica / Jordan / Japan / Kenya / Kyrgyzstan / Cambodia / Kiribati / Comoros / Saint Kitts and Nevis / North Korea / South Korea / Kuwait / Cayman Islands / Kazakhstan / Laos / Lebanon / Saint Lucia / Liechtenstein / Sri Lanka / Liberia / Lesotho / Lithuania / Luxembourg / Latvia / Libya / Morocco / Monaco / Moldova / Montenegro / Saint Martin (French part) / Madagascar / Marshall Islands / North Macedonia / Mali / Myanmar / Mongolia / Macao / Northern Mariana Islands / Martinique / Mauritania / Montserrat / Malta / Mauritius / Maldives / Malawi / Mexico / Malaysia / Mozambique / Namibia / New Caledonia / Niger / Norfolk Island / Nigeria / Nicaragua / Netherlands / Norway / Nepal / Nauru / Niue / New Zealand / Oman / Panama / Peru / French Polynesia / Papua New Guinea / Philippines / Pakistan / Poland / Saint Pierre and Miquelon / Pitcairn / Puerto Rico / Palestine / Portugal / Palau / Paraguay / Qatar / Réunion / Romania / Serbia / Russia / Rwanda / Saudi Arabia / Solomon Islands / Seychelles / Sudan / Sweden / Singapore / Saint Helena, Ascension and Tristan da Cunha / Slovenia / Svalbard and Jan Mayen / Slovakia / Sierra Leone / San Marino / Senegal / Somalia / Suriname / South Sudan / Sao Tome and Principe / El Salvador / Sint Maarten (Dutch part) / Syria / Eswatini / Turks and Caicos Islands / Chad / French Southern Territories / Togo / Thailand / Tajikistan / Tokelau / Timor-Leste / Turkmenistan / Tunisia / Tonga / Türkiye / Trinidad and Tobago / Tuvalu / Taiwan / Tanzania / Ukraine / Uganda / United States Minor Outlying Islands / United States / Uruguay / Uzbekistan / Holy See / Saint Vincent and the Grenadines / Venezuela / Virgin Islands (British) / Virgin Islands (U.S.) / Vietnam / Vanuatu / Wallis and Futuna / Samoa / Yemen / Mayotte / South Africa / Zambia / Zimbabwe)",
-      "listings": 1,
-      "remote": true,
-      "posted": "2026-12-08",
-      "first_seen": "2026-12-11",
-      "new": true,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Orthopedic",
-        "orthopedic"
       ]
     },
     {
@@ -1500,6 +1475,31 @@
         "board-certified",
         "residency",
         "primary care"
+      ]
+    },
+    {
+      "company": "OpenTrain AI",
+      "title": "Orthopedic Coder for CDI Label Review",
+      "url": "https://www.opentrain.ai/jobs/orthopedic-coder-for-cdi-label-review--cmxevvg7b000007ianccdr6jm/",
+      "status": "pay_unlisted",
+      "pay": "",
+      "pay_min_hourly": null,
+      "pay_max_hourly": null,
+      "pay_basis": "",
+      "pay_quote": "",
+      "employment_type": "CONTRACTOR, PART_TIME",
+      "location": "Remote (Andorra / United Arab Emirates / Afghanistan / Antigua and Barbuda / Anguilla / Albania / Armenia / Angola / Antarctica / Argentina / American Samoa / Austria / Australia / Aruba / Åland Islands / Azerbaijan / Bosnia and Herzegovina / Barbados / Bangladesh / Belgium / Burkina Faso / Bulgaria / Bahrain / Burundi / Benin / Saint Barthélemy / Bermuda / Brunei / Bolivia / Bonaire, Sint Eustatius and Saba / Brazil / Bahamas / Bhutan / Bouvet Island / Botswana / Belarus / Belize / Canada / Cocos (Keeling) Islands / Congo (DRC) / Central African Republic / Congo (Republic) / Switzerland / Côte d’Ivoire / Cook Islands / Chile / Cameroon / China / Colombia / Costa Rica / Cuba / Cabo Verde / Curaçao / Christmas Island / Cyprus / Czechia / Germany / Djibouti / Denmark / Dominica / Dominican Republic / Algeria / Ecuador / Estonia / Egypt / Western Sahara / Eritrea / Spain / Ethiopia / Finland / Fiji / Falkland Islands (Malvinas) / Micronesia / Faroe Islands / France / Gabon / United Kingdom / Grenada / Georgia / French Guiana / Guernsey / Ghana / Gibraltar / Greenland / Gambia / Guinea / Guadeloupe / Equatorial Guinea / Greece / South Georgia and the South Sandwich Islands / Guatemala / Guam / Guinea-Bissau / Guyana / Hong Kong / Heard Island and McDonald Islands / Honduras / Croatia / Haiti / Hungary / Indonesia / Ireland / Israel / Isle of Man / India / British Indian Ocean Territory / Iraq / Iran / Iceland / Italy / Jersey / Jamaica / Jordan / Japan / Kenya / Kyrgyzstan / Cambodia / Kiribati / Comoros / Saint Kitts and Nevis / North Korea / South Korea / Kuwait / Cayman Islands / Kazakhstan / Laos / Lebanon / Saint Lucia / Liechtenstein / Sri Lanka / Liberia / Lesotho / Lithuania / Luxembourg / Latvia / Libya / Morocco / Monaco / Moldova / Montenegro / Saint Martin (French part) / Madagascar / Marshall Islands / North Macedonia / Mali / Myanmar / Mongolia / Macao / Northern Mariana Islands / Martinique / Mauritania / Montserrat / Malta / Mauritius / Maldives / Malawi / Mexico / Malaysia / Mozambique / Namibia / New Caledonia / Niger / Norfolk Island / Nigeria / Nicaragua / Netherlands / Norway / Nepal / Nauru / Niue / New Zealand / Oman / Panama / Peru / French Polynesia / Papua New Guinea / Philippines / Pakistan / Poland / Saint Pierre and Miquelon / Pitcairn / Puerto Rico / Palestine / Portugal / Palau / Paraguay / Qatar / Réunion / Romania / Serbia / Russia / Rwanda / Saudi Arabia / Solomon Islands / Seychelles / Sudan / Sweden / Singapore / Saint Helena, Ascension and Tristan da Cunha / Slovenia / Svalbard and Jan Mayen / Slovakia / Sierra Leone / San Marino / Senegal / Somalia / Suriname / South Sudan / Sao Tome and Principe / El Salvador / Sint Maarten (Dutch part) / Syria / Eswatini / Turks and Caicos Islands / Chad / French Southern Territories / Togo / Thailand / Tajikistan / Tokelau / Timor-Leste / Turkmenistan / Tunisia / Tonga / Türkiye / Trinidad and Tobago / Tuvalu / Taiwan / Tanzania / Ukraine / Uganda / United States Minor Outlying Islands / United States / Uruguay / Uzbekistan / Holy See / Saint Vincent and the Grenadines / Venezuela / Virgin Islands (British) / Virgin Islands (U.S.) / Vietnam / Vanuatu / Wallis and Futuna / Samoa / Yemen / Mayotte / South Africa / Zambia / Zimbabwe)",
+      "listings": 1,
+      "remote": true,
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-11",
+      "new": false,
+      "category": "AI expert platform",
+      "source": "page:www.opentrain.ai",
+      "via": "",
+      "physician_terms": [
+        "Orthopedic",
+        "orthopedic"
       ]
     },
     {
