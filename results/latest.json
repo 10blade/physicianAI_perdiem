@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-12T04:22:15Z",
+  "updated": "2026-12-13T03:04:13Z",
   "min_hourly_usd": 100.0,
   "pay_rule": "top",
   "partial_run": false,
   "counts": {
-    "qualified": 35,
+    "qualified": 34,
     "pay_unlisted": 11,
-    "new_qualified": 0,
+    "new_qualified": 1,
     "new_pay_unlisted": 0,
     "sources_ok": 38,
     "sources_failed": 1,
-    "postings_scanned": 12082
+    "postings_scanned": 11674
   },
   "jobs": [
     {
@@ -432,33 +432,6 @@
     },
     {
       "company": "OpenTrain AI",
-      "title": "Ophthalmologist AI Evaluation Expert",
-      "url": "https://www.opentrain.ai/jobs/ophthalmology-ai-evaluation-expert--cmx17o4pa00ds08kz1ekx8thj/",
-      "status": "qualified",
-      "pay": "$100–$150/hr",
-      "pay_min_hourly": 100.0,
-      "pay_max_hourly": 150.0,
-      "pay_basis": "hour",
-      "pay_quote": "100–150 USD per hour; $100 to $150 per hour",
-      "employment_type": "CONTRACTOR, PART_TIME",
-      "location": "Remote (United Arab Emirates / Argentina / Austria / Bangladesh / Belgium / Bahrain / Brazil / Canada / Switzerland / Chile / Colombia / Germany / Denmark / Algeria / Egypt / Spain / France / United Kingdom / Ghana / Greece / Indonesia / India / Italy / Jordan / Japan / Kenya / Kyrgyzstan / Kuwait / Kazakhstan / Lebanon / Sri Lanka / Morocco / Mexico / Malaysia / Nigeria / Netherlands / Oman / Peru / Philippines / Pakistan / Palestine / Portugal / Qatar / Saudi Arabia / Singapore / Thailand / Tunisia / Taiwan / United States / Uzbekistan / Vietnam / South Africa)",
-      "listings": 1,
-      "remote": true,
-      "posted": "2026-11-29",
-      "first_seen": "2026-12-10",
-      "new": false,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Ophthalmologist",
-        "residency",
-        "ophthalmology",
-        "clinical practice"
-      ]
-    },
-    {
-      "company": "OpenTrain AI",
       "title": "Pediatrician AI Training Reviewer",
       "url": "https://www.opentrain.ai/jobs/pediatrician-ai-training-reviewer--cmxgoyyy2008k08jmz6rkv68c/",
       "status": "qualified",
@@ -486,8 +459,8 @@
     },
     {
       "company": "OpenTrain AI (medical jobs)",
-      "title": "Dermatologist AI Evaluation Expert (English)",
-      "url": "https://www.opentrain.ai/jobs/dermatology-ai-evaluation-expert--cmx175lbp00dp08k2mmkt97dc/",
+      "title": "Ophthalmologist AI Evaluation Expert",
+      "url": "https://www.opentrain.ai/jobs/ophthalmology-ai-evaluation-expert--cmx17o4pa00ds08kz1ekx8thj/",
       "status": "qualified",
       "pay": "$100–$150/hr",
       "pay_min_hourly": 100.0,
@@ -499,13 +472,13 @@
       "listings": 1,
       "remote": null,
       "posted": "",
-      "first_seen": "2026-12-11",
-      "new": false,
+      "first_seen": "2026-12-13",
+      "new": true,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
       "physician_terms": [
-        "Dermatologist"
+        "Ophthalmologist"
       ]
     },
     {

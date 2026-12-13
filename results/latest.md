@@ -1,8 +1,8 @@
 # Physician AI tasks paying $100+/hr
 
-Updated **2026-12-12 04:22 UTC** · 38 of 53 sources searched · 12,082 postings scanned
+Updated **2026-12-13 03:04 UTC** · 38 of 53 sources searched · 11,674 postings scanned
 
-## ✅ Pays $100/hr or more — 35 roles
+## ✅ Pays $100/hr or more — 34 roles
 
 |  | Company | Role | Pay | Type | Location | Posted |
 |---|---|---|---|---|---|---|
@@ -21,9 +21,8 @@ Updated **2026-12-12 04:22 UTC** · 38 of 53 sources searched · 12,082 postings
 |  | OpenTrain AI | [Medicine Practitioner, Primary Care AI Case Reviewer](https://www.opentrain.ai/jobs/primary-care-physician-ai-case-reviewer--cmx9hs8ob000008jtxldej8ua/) | $150/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-04 |
 |  | OpenTrain AI | [Nephrologist, Nephrology AI Evaluation Expert](https://www.opentrain.ai/jobs/nephrology-ai-evaluation-expert--cmx17o59m00e208kzcr4c589v/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-11-29 |
 |  | OpenTrain AI | [Neurologist, Neurology AI Evaluation Expert (English)](https://www.opentrain.ai/jobs/neurology-ai-evaluation-expert--cmxgpj6ye000f08l1j9tv7lbi/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
-|  | OpenTrain AI | [Ophthalmologist AI Evaluation Expert](https://www.opentrain.ai/jobs/ophthalmology-ai-evaluation-expert--cmx17o4pa00ds08kz1ekx8thj/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-11-29 |
 |  | OpenTrain AI | [Pediatrician AI Training Reviewer](https://www.opentrain.ai/jobs/pediatrician-ai-training-reviewer--cmxgoyyy2008k08jmz6rkv68c/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
-|  | OpenTrain AI (medical jobs) | [Dermatologist AI Evaluation Expert (English)](https://www.opentrain.ai/jobs/dermatology-ai-evaluation-expert--cmx175lbp00dp08k2mmkt97dc/) | $100–$150/hr | flexible |  | — |
+| 🆕 | OpenTrain AI (medical jobs) | [Ophthalmologist AI Evaluation Expert](https://www.opentrain.ai/jobs/ophthalmology-ai-evaluation-expert--cmx17o4pa00ds08kz1ekx8thj/) | $100–$150/hr | flexible |  | — |
 |  | Prolific | [AI Training - Doctors who hold an advanced degree in non-medical field](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5057049101) | $150/hr | flexible | Remote | 2026-12-02 |
 |  | Prolific | [AI Training - Physicians who hold an advanced degree in non-medical field](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5057137101) | $150/hr | flexible | Remote | 2026-12-02 |
 |  | Prolific | [Doctors - AI Training](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4854898101) | $80–$150/hr | flexible | 45 listings · Remote | 2026-04-29 |

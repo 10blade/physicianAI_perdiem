@@ -1,6 +1,6 @@
 # Sources searched
 
-Run of 2026-12-12 04:22 UTC. "Matches" counts physician postings that made the report (before repeats across sources and locations are merged).
+Run of 2026-12-13 03:04 UTC. "Matches" counts physician postings that made the report (before repeats across sources and locations are merged).
 
 | Source | Board or page | Status | Postings | Matches | Note |
 |---|---|---|---|---|---|
@@ -36,9 +36,9 @@ Run of 2026-12-12 04:22 UTC. "Matches" counts physician postings that made the r
 | Nabla | ashby:nabla | ✅ ok | 9 | 0 | auto-detected |
 | Navina | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-02) |
 | Notable Health | ashby:notable | ✅ ok | 8 | 0 | auto-detected |
-| OpenAI | ashby:openai | ✅ ok | 905 | 0 |  |
+| OpenAI | ashby:openai | ✅ ok | 904 | 0 |  |
 | OpenEvidence | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-04) |
-| OpenTrain AI (medical jobs) | https://www.opentrain.ai/jobs/category/medical-health/ | ✅ ok | 36 | 21 | 36 physician-looking links, 25 opened |
+| OpenTrain AI (medical jobs) | https://www.opentrain.ai/jobs/category/medical-health/ | ✅ ok | 36 | 20 | 36 physician-looking links, 25 opened |
 | Pareto AI | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-02) |
 | PathAI | greenhouse:pathai | ✅ ok | 21 | 0 | auto-detected |
 | Prolific | greenhouse:prolificacademicltd | ✅ ok | 4,276 | 365 |  |
@@ -51,7 +51,7 @@ Run of 2026-12-12 04:22 UTC. "Matches" counts physician postings that made the r
 | SuperAnnotate | lever:superannotate | ✅ ok | 3 | 0 | auto-detected |
 | Surge AI | ashby:surge-ai | ✅ ok | 36 | 0 | auto-detected |
 | Tempus | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-02) |
-| Toloka AI | workable:toloka-ai | ✅ ok | 4,479 | 0 |  |
+| Toloka AI | workable:toloka-ai | ✅ ok | 4,072 | 0 |  |
 | Truveta | greenhouse:truveta | ✅ ok | 34 | 0 | auto-detected |
 | Turing | greenhouse:turing | ✅ ok | 30 | 0 | auto-detected |
 | Turing (careers page) | https://turing.betterteam.com/ | ✅ ok | 6 | 4 | 6 physician-looking links, 6 opened |
