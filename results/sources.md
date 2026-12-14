@@ -1,10 +1,10 @@
 # Sources searched
 
-Run of 2026-12-13 03:04 UTC. "Matches" counts physician postings that made the report (before repeats across sources and locations are merged).
+Run of 2026-12-14 02:33 UTC. "Matches" counts physician postings that made the report (before repeats across sources and locations are merged).
 
 | Source | Board or page | Status | Postings | Matches | Note |
 |---|---|---|---|---|---|
-| 24-MAG (careers page) | https://www.careers-page.com/24-mag | ✅ ok | 0 | 0 | no job links found (the page may need JavaScript); check it by hand |
+| 24-MAG (careers page) | https://www.careers-page.com/24-mag | ✅ ok | 1 | 1 | 1 physician-looking links, 1 opened |
 | Abridge | ashby:abridge | ✅ ok | 34 | 0 | auto-detected |
 | AfterQuery | ashby:afterquery | ✅ ok | 43 | 0 | auto-detected |
 | Akido Labs | greenhouse:akidolabs | ✅ ok | 32 | 0 | auto-detected |
@@ -36,11 +36,11 @@ Run of 2026-12-13 03:04 UTC. "Matches" counts physician postings that made the r
 | Nabla | ashby:nabla | ✅ ok | 9 | 0 | auto-detected |
 | Navina | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-02) |
 | Notable Health | ashby:notable | ✅ ok | 8 | 0 | auto-detected |
-| OpenAI | ashby:openai | ✅ ok | 904 | 0 |  |
+| OpenAI | ashby:openai | ✅ ok | 902 | 0 |  |
 | OpenEvidence | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-04) |
-| OpenTrain AI (medical jobs) | https://www.opentrain.ai/jobs/category/medical-health/ | ✅ ok | 36 | 20 | 36 physician-looking links, 25 opened |
+| OpenTrain AI (medical jobs) | https://www.opentrain.ai/jobs/category/medical-health/ | ✅ ok | 37 | 21 | 37 physician-looking links, 25 opened |
 | Pareto AI | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-02) |
-| PathAI | greenhouse:pathai | ✅ ok | 21 | 0 | auto-detected |
+| PathAI | greenhouse:pathai | ✅ ok | 20 | 0 | auto-detected |
 | Prolific | greenhouse:prolificacademicltd | ✅ ok | 4,276 | 365 |  |
 | Rad AI | ashby:radai | ✅ ok | 23 | 0 | auto-detected |
 | Regard | ashby:regard | ✅ ok | 2 | 0 | auto-detected |

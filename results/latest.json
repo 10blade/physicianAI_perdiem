@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-13T03:04:13Z",
+  "updated": "2026-12-14T02:33:27Z",
   "min_hourly_usd": 100.0,
   "pay_rule": "top",
   "partial_run": false,
   "counts": {
-    "qualified": 34,
+    "qualified": 36,
     "pay_unlisted": 11,
-    "new_qualified": 1,
+    "new_qualified": 3,
     "new_pay_unlisted": 0,
     "sources_ok": 38,
     "sources_failed": 1,
-    "postings_scanned": 11674
+    "postings_scanned": 11673
   },
   "jobs": [
     {
@@ -377,33 +377,6 @@
     },
     {
       "company": "OpenTrain AI",
-      "title": "Nephrologist, Nephrology AI Evaluation Expert",
-      "url": "https://www.opentrain.ai/jobs/nephrology-ai-evaluation-expert--cmx17o59m00e208kzcr4c589v/",
-      "status": "qualified",
-      "pay": "$100–$150/hr",
-      "pay_min_hourly": 100.0,
-      "pay_max_hourly": 150.0,
-      "pay_basis": "hour",
-      "pay_quote": "100–150 USD per hour; $100 to $150 per hour",
-      "employment_type": "CONTRACTOR, PART_TIME",
-      "location": "Remote (United Arab Emirates / Argentina / Austria / Bangladesh / Belgium / Bahrain / Brazil / Canada / Switzerland / Chile / Colombia / Germany / Denmark / Algeria / Egypt / Spain / France / United Kingdom / Ghana / Greece / Indonesia / India / Italy / Jordan / Japan / Kenya / Kyrgyzstan / Kuwait / Kazakhstan / Lebanon / Sri Lanka / Morocco / Mexico / Malaysia / Nigeria / Netherlands / Oman / Peru / Philippines / Pakistan / Palestine / Portugal / Qatar / Saudi Arabia / Singapore / Thailand / Tunisia / Taiwan / United States / Uzbekistan / Vietnam / South Africa)",
-      "listings": 1,
-      "remote": true,
-      "posted": "2026-11-29",
-      "first_seen": "2026-11-29",
-      "new": false,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Nephrologist",
-        "Nephrology",
-        "nephrology",
-        "clinical practice"
-      ]
-    },
-    {
-      "company": "OpenTrain AI",
       "title": "Neurologist, Neurology AI Evaluation Expert (English)",
       "url": "https://www.opentrain.ai/jobs/neurology-ai-evaluation-expert--cmxgpj6ye000f08l1j9tv7lbi/",
       "status": "qualified",
@@ -459,6 +432,31 @@
     },
     {
       "company": "OpenTrain AI (medical jobs)",
+      "title": "Nephrologist, Nephrology AI Evaluation Expert",
+      "url": "https://www.opentrain.ai/jobs/nephrology-ai-evaluation-expert--cmx17o59m00e208kzcr4c589v/",
+      "status": "qualified",
+      "pay": "$100–$150/hr",
+      "pay_min_hourly": 100.0,
+      "pay_max_hourly": 150.0,
+      "pay_basis": "hour",
+      "pay_quote": "$100 to $150 per hour; $100-$150/hr",
+      "employment_type": "",
+      "location": "",
+      "listings": 1,
+      "remote": null,
+      "posted": "",
+      "first_seen": "2026-12-14",
+      "new": true,
+      "category": "AI expert platform",
+      "source": "page:www.opentrain.ai",
+      "via": "",
+      "physician_terms": [
+        "Nephrologist",
+        "Nephrology"
+      ]
+    },
+    {
+      "company": "OpenTrain AI (medical jobs)",
       "title": "Ophthalmologist AI Evaluation Expert",
       "url": "https://www.opentrain.ai/jobs/ophthalmology-ai-evaluation-expert--cmx17o4pa00ds08kz1ekx8thj/",
       "status": "qualified",
@@ -473,7 +471,7 @@
       "remote": null,
       "posted": "",
       "first_seen": "2026-12-13",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -556,6 +554,32 @@
         "Doctors",
         "Medical Doctors",
         "clinical experience"
+      ]
+    },
+    {
+      "company": "OpenTrain AI (medical jobs)",
+      "title": "Hire Medical Experts for AI Training",
+      "url": "https://www.opentrain.ai/hire/medical-experts/",
+      "status": "qualified",
+      "pay": "$10–$140/hr",
+      "pay_min_hourly": 10.0,
+      "pay_max_hourly": 140.0,
+      "pay_basis": "hour",
+      "pay_quote": "$10 /hr; $10/hr; $15/hr; $50/hr; $25/hr; $30/hr; $40/hr; $20/hr; $12/hr; $140/hr; $14/hr; $10 to $30 an hour; $50 /hr; $25 /hr; $15 /hr; $36/hr",
+      "employment_type": "",
+      "location": "",
+      "listings": 1,
+      "remote": null,
+      "posted": "",
+      "first_seen": "2026-12-14",
+      "new": true,
+      "category": "AI expert platform",
+      "source": "page:www.opentrain.ai",
+      "via": "",
+      "physician_terms": [
+        "Medical Experts",
+        "Medical",
+        "Physician"
       ]
     },
     {
@@ -831,6 +855,36 @@
         "Rheumatologist",
         "Clinical",
         "rheumatology"
+      ]
+    },
+    {
+      "company": "24-MAG",
+      "title": "Remote | Family Medicine Hospitalist — $80–$115/hour",
+      "url": "https://www.careers-page.com/24-mag/job/8XRXVRWR",
+      "status": "qualified",
+      "pay": "$80–$115/hr",
+      "pay_min_hourly": 80.0,
+      "pay_max_hourly": 115.0,
+      "pay_basis": "hour",
+      "pay_quote": "$80-$115/hour",
+      "employment_type": "OTHER",
+      "location": "New York, United States",
+      "listings": 1,
+      "remote": null,
+      "posted": "2026-12-13",
+      "first_seen": "2026-12-14",
+      "new": true,
+      "category": "Recruiter",
+      "source": "page:www.careers-page.com",
+      "via": "",
+      "physician_terms": [
+        "Hospitalist",
+        "Family Medicine",
+        "Medicine",
+        "Physicians",
+        "MD",
+        "MD or DO",
+        "patient care"
       ]
     },
     {
