@@ -1,9 +1,10 @@
-## 3 new physician AI task(s) paying $100+/hr
+## 4 new physician AI task(s) paying $100+/hr
 
 |  | Company | Role | Pay | Type | Location | Posted |
 |---|---|---|---|---|---|---|
-| 🆕 | OpenTrain AI (medical jobs) | [Nephrologist, Nephrology AI Evaluation Expert](https://www.opentrain.ai/jobs/nephrology-ai-evaluation-expert--cmx17o59m00e208kzcr4c589v/) | $100–$150/hr | flexible |  | — |
-| 🆕 | OpenTrain AI (medical jobs) | [Hire Medical Experts for AI Training](https://www.opentrain.ai/hire/medical-experts/) | $10–$140/hr | flexible |  | — |
-| 🆕 | 24-MAG | [Remote \| Family Medicine Hospitalist — $80–$115/hour](https://www.careers-page.com/24-mag/job/8XRXVRWR) | $80–$115/hr | OTHER | New York, United States | 2026-12-13 |
+| 🆕 | Turing | [Medical Experts](https://turing.betterteam.com/medical-experts) | $200–$300/hr | CONTRACTOR | Remote (Seattle, Washington, US) | 2026-12-14 |
+| 🆕 | OpenTrain AI (medical jobs) | [Endocrinologist Clinical AI Review](https://www.opentrain.ai/jobs/endocrinology-ai-training-expert--cmx187ona000c08jvevl8ua3a/) | $100–$150/hr | flexible |  | — |
+| 🆕 | 24-MAG (careers page) | [Remote \| General Physician — $80–$100/hour](https://www.careers-page.com/24-mag/job/V679X458) | $80–$100/hr | flexible |  | — |
+| 🆕 | OpenTrain AI | [General Physician Medical AI Training](https://www.opentrain.ai/jobs/medical-documentation-ai-training-physician--cmxo969vi000208jq0uh1arq3/) | $80–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-15 |
 
 Full list: [results/latest.md](https://github.com/10blade/physicianAI_perdiem/blob/main/results/latest.md)
