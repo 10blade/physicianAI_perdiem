@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-15T08:48:17Z",
+  "updated": "2026-12-16T05:06:26Z",
   "min_hourly_usd": 100.0,
   "pay_rule": "top",
   "partial_run": false,
   "counts": {
-    "qualified": 36,
-    "pay_unlisted": 11,
-    "new_qualified": 4,
+    "qualified": 32,
+    "pay_unlisted": 10,
+    "new_qualified": 1,
     "new_pay_unlisted": 0,
     "sources_ok": 38,
     "sources_failed": 1,
-    "postings_scanned": 11341
+    "postings_scanned": 11663
   },
   "jobs": [
     {
@@ -59,7 +59,7 @@
       "remote": true,
       "posted": "2026-12-14",
       "first_seen": "2026-12-15",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:turing.betterteam.com",
       "via": "",
@@ -205,34 +205,29 @@
       ]
     },
     {
-      "company": "OpenTrain AI",
-      "title": "Medical Expert, Dermatology",
+      "company": "OpenTrain AI (medical jobs)",
+      "title": "Medical Expert, Dermatology (USA)",
       "url": "https://www.opentrain.ai/jobs/medical-expert-dermatology--cmx3pfrzw003y08i901fxifpx/",
       "status": "qualified",
       "pay": "$170/hr",
       "pay_min_hourly": 170.0,
       "pay_max_hourly": 170.0,
       "pay_basis": "hour",
-      "pay_quote": "170–170 USD per hour; $170 per hour",
-      "employment_type": "CONTRACTOR, PART_TIME",
-      "location": "Remote (United States)",
+      "pay_quote": "$170 per hour; $170/hr",
+      "employment_type": "",
+      "location": "",
       "listings": 1,
-      "remote": true,
-      "posted": "2026-11-30",
-      "first_seen": "2026-12-03",
-      "new": false,
+      "remote": null,
+      "posted": "",
+      "first_seen": "2026-12-16",
+      "new": true,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
       "physician_terms": [
         "Dermatology",
         "Medical Expert",
-        "Medical",
-        "medical licensure",
-        "residency",
-        "MBBS",
-        "MD",
-        "dermatology"
+        "Medical"
       ]
     },
     {
@@ -401,56 +396,6 @@
         "residency",
         "pediatrics",
         "clinical practice"
-      ]
-    },
-    {
-      "company": "OpenTrain AI (medical jobs)",
-      "title": "Endocrinologist Clinical AI Review",
-      "url": "https://www.opentrain.ai/jobs/endocrinology-ai-training-expert--cmx187ona000c08jvevl8ua3a/",
-      "status": "qualified",
-      "pay": "$100–$150/hr",
-      "pay_min_hourly": 100.0,
-      "pay_max_hourly": 150.0,
-      "pay_basis": "hour",
-      "pay_quote": "$100 to $150 per hour; $100-$150/hr",
-      "employment_type": "",
-      "location": "",
-      "listings": 1,
-      "remote": null,
-      "posted": "",
-      "first_seen": "2026-12-15",
-      "new": true,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Endocrinologist",
-        "Clinical"
-      ]
-    },
-    {
-      "company": "OpenTrain AI (medical jobs)",
-      "title": "Nephrologist, Nephrology AI Evaluation Expert",
-      "url": "https://www.opentrain.ai/jobs/nephrology-ai-evaluation-expert--cmx17o59m00e208kzcr4c589v/",
-      "status": "qualified",
-      "pay": "$100–$150/hr",
-      "pay_min_hourly": 100.0,
-      "pay_max_hourly": 150.0,
-      "pay_basis": "hour",
-      "pay_quote": "$100 to $150 per hour; $100-$150/hr",
-      "employment_type": "",
-      "location": "",
-      "listings": 1,
-      "remote": null,
-      "posted": "",
-      "first_seen": "2026-12-14",
-      "new": false,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Nephrologist",
-        "Nephrology"
       ]
     },
     {
@@ -779,35 +724,6 @@
     },
     {
       "company": "OpenTrain AI",
-      "title": "Physician Expert Panel AI Training Role (English)",
-      "url": "https://www.opentrain.ai/jobs/physician-ai-training-expert--cmx19beps000s08jsvmi58wwi/",
-      "status": "qualified",
-      "pay": "$80–$120/hr",
-      "pay_min_hourly": 80.0,
-      "pay_max_hourly": 120.0,
-      "pay_basis": "hour",
-      "pay_quote": "80–120 USD per hour; $80 to $120 per hour",
-      "employment_type": "CONTRACTOR, PART_TIME",
-      "location": "Remote (United Arab Emirates / Argentina / Austria / Bangladesh / Belgium / Bahrain / Brazil / Canada / Switzerland / Chile / Colombia / Germany / Denmark / Algeria / Egypt / Spain / France / United Kingdom / Ghana / Greece / Indonesia / India / Italy / Jordan / Japan / Kenya / Kyrgyzstan / Kuwait / Kazakhstan / Lebanon / Sri Lanka / Morocco / Mexico / Malaysia / Nigeria / Netherlands / Oman / Peru / Philippines / Pakistan / Palestine / Portugal / Qatar / Saudi Arabia / Singapore / Thailand / Tunisia / Taiwan / United States / Uzbekistan / Vietnam / South Africa)",
-      "listings": 1,
-      "remote": true,
-      "posted": "2026-11-29",
-      "first_seen": "2026-12-02",
-      "new": false,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Physician",
-        "Physicians",
-        "residency",
-        "MBBS",
-        "MD",
-        "clinical practice"
-      ]
-    },
-    {
-      "company": "OpenTrain AI",
       "title": "Rheumatologist Clinical AI Evaluation",
       "url": "https://www.opentrain.ai/jobs/rheumatology-ai-training-expert--cmx9b52d8000507l5ume7ihes/",
       "status": "qualified",
@@ -889,34 +805,6 @@
       ]
     },
     {
-      "company": "24-MAG (careers page)",
-      "title": "Remote | General Physician — $80–$100/hour",
-      "url": "https://www.careers-page.com/24-mag/job/V679X458",
-      "status": "qualified",
-      "pay": "$80–$100/hr",
-      "pay_min_hourly": 80.0,
-      "pay_max_hourly": 100.0,
-      "pay_basis": "hour",
-      "pay_quote": "$80-$100/hour",
-      "employment_type": "",
-      "location": "",
-      "listings": 1,
-      "remote": null,
-      "posted": "",
-      "first_seen": "2026-12-15",
-      "new": true,
-      "category": "Recruiter",
-      "source": "page:www.careers-page.com",
-      "via": "",
-      "physician_terms": [
-        "Physician",
-        "MD",
-        "MD or DO",
-        "Family Medicine",
-        "clinical practice"
-      ]
-    },
-    {
       "company": "OpenTrain AI",
       "title": "Critical Care Physician (Intensivist)",
       "url": "https://www.opentrain.ai/jobs/critical-care-physician-ai-evaluation-expert--cmx6obm9k000507ju8zgayfai/",
@@ -961,7 +849,7 @@
       "remote": true,
       "posted": "2026-12-15",
       "first_seen": "2026-12-15",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -1389,37 +1277,6 @@
     },
     {
       "company": "K Health",
-      "title": "Medical Director-Health System Partnerships",
-      "url": "https://job-boards.greenhouse.io/khealthcareers/jobs/6224078004",
-      "status": "salaried",
-      "pay": "≈$168.27/hr (annual rate)",
-      "pay_min_hourly": 168.27,
-      "pay_max_hourly": 168.27,
-      "pay_basis": "year",
-      "pay_quote": "Compensation:: 350,000–350,000 USD",
-      "employment_type": "",
-      "location": "Remote",
-      "listings": 1,
-      "remote": null,
-      "posted": "2026-10-14",
-      "first_seen": "",
-      "new": false,
-      "category": "Health AI",
-      "source": "greenhouse:khealthcareers",
-      "via": "",
-      "physician_terms": [
-        "Medical Director",
-        "Medical",
-        "Health",
-        "physician",
-        "Board Certified",
-        "residency",
-        "primary care",
-        "clinical practice"
-      ]
-    },
-    {
-      "company": "K Health",
       "title": "Weekdays | Primary Care Physician (FM/IM) | IMLC or FL, NJ, NY, TX, WI, MN, IA | Remote",
       "url": "https://job-boards.greenhouse.io/khealthcareers/jobs/5677543004",
       "status": "salaried",
@@ -1504,31 +1361,6 @@
         "board-certified",
         "residency",
         "primary care"
-      ]
-    },
-    {
-      "company": "OpenTrain AI",
-      "title": "Orthopedic Coder for CDI Label Review",
-      "url": "https://www.opentrain.ai/jobs/orthopedic-coder-for-cdi-label-review--cmxevvg7b000007ianccdr6jm/",
-      "status": "pay_unlisted",
-      "pay": "",
-      "pay_min_hourly": null,
-      "pay_max_hourly": null,
-      "pay_basis": "",
-      "pay_quote": "",
-      "employment_type": "CONTRACTOR, PART_TIME",
-      "location": "Remote (Andorra / United Arab Emirates / Afghanistan / Antigua and Barbuda / Anguilla / Albania / Armenia / Angola / Antarctica / Argentina / American Samoa / Austria / Australia / Aruba / Åland Islands / Azerbaijan / Bosnia and Herzegovina / Barbados / Bangladesh / Belgium / Burkina Faso / Bulgaria / Bahrain / Burundi / Benin / Saint Barthélemy / Bermuda / Brunei / Bolivia / Bonaire, Sint Eustatius and Saba / Brazil / Bahamas / Bhutan / Bouvet Island / Botswana / Belarus / Belize / Canada / Cocos (Keeling) Islands / Congo (DRC) / Central African Republic / Congo (Republic) / Switzerland / Côte d’Ivoire / Cook Islands / Chile / Cameroon / China / Colombia / Costa Rica / Cuba / Cabo Verde / Curaçao / Christmas Island / Cyprus / Czechia / Germany / Djibouti / Denmark / Dominica / Dominican Republic / Algeria / Ecuador / Estonia / Egypt / Western Sahara / Eritrea / Spain / Ethiopia / Finland / Fiji / Falkland Islands (Malvinas) / Micronesia / Faroe Islands / France / Gabon / United Kingdom / Grenada / Georgia / French Guiana / Guernsey / Ghana / Gibraltar / Greenland / Gambia / Guinea / Guadeloupe / Equatorial Guinea / Greece / South Georgia and the South Sandwich Islands / Guatemala / Guam / Guinea-Bissau / Guyana / Hong Kong / Heard Island and McDonald Islands / Honduras / Croatia / Haiti / Hungary / Indonesia / Ireland / Israel / Isle of Man / India / British Indian Ocean Territory / Iraq / Iran / Iceland / Italy / Jersey / Jamaica / Jordan / Japan / Kenya / Kyrgyzstan / Cambodia / Kiribati / Comoros / Saint Kitts and Nevis / North Korea / South Korea / Kuwait / Cayman Islands / Kazakhstan / Laos / Lebanon / Saint Lucia / Liechtenstein / Sri Lanka / Liberia / Lesotho / Lithuania / Luxembourg / Latvia / Libya / Morocco / Monaco / Moldova / Montenegro / Saint Martin (French part) / Madagascar / Marshall Islands / North Macedonia / Mali / Myanmar / Mongolia / Macao / Northern Mariana Islands / Martinique / Mauritania / Montserrat / Malta / Mauritius / Maldives / Malawi / Mexico / Malaysia / Mozambique / Namibia / New Caledonia / Niger / Norfolk Island / Nigeria / Nicaragua / Netherlands / Norway / Nepal / Nauru / Niue / New Zealand / Oman / Panama / Peru / French Polynesia / Papua New Guinea / Philippines / Pakistan / Poland / Saint Pierre and Miquelon / Pitcairn / Puerto Rico / Palestine / Portugal / Palau / Paraguay / Qatar / Réunion / Romania / Serbia / Russia / Rwanda / Saudi Arabia / Solomon Islands / Seychelles / Sudan / Sweden / Singapore / Saint Helena, Ascension and Tristan da Cunha / Slovenia / Svalbard and Jan Mayen / Slovakia / Sierra Leone / San Marino / Senegal / Somalia / Suriname / South Sudan / Sao Tome and Principe / El Salvador / Sint Maarten (Dutch part) / Syria / Eswatini / Turks and Caicos Islands / Chad / French Southern Territories / Togo / Thailand / Tajikistan / Tokelau / Timor-Leste / Turkmenistan / Tunisia / Tonga / Türkiye / Trinidad and Tobago / Tuvalu / Taiwan / Tanzania / Ukraine / Uganda / United States Minor Outlying Islands / United States / Uruguay / Uzbekistan / Holy See / Saint Vincent and the Grenadines / Venezuela / Virgin Islands (British) / Virgin Islands (U.S.) / Vietnam / Vanuatu / Wallis and Futuna / Samoa / Yemen / Mayotte / South Africa / Zambia / Zimbabwe)",
-      "listings": 1,
-      "remote": true,
-      "posted": "2026-12-08",
-      "first_seen": "2026-12-11",
-      "new": false,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Orthopedic",
-        "orthopedic"
       ]
     },
     {
