@@ -1,8 +1,8 @@
 # Physician AI tasks paying $100+/hr
 
-Updated **2026-12-16 05:06 UTC** · 38 of 53 sources searched · 11,663 postings scanned
+Updated **2026-12-16 20:21 UTC** · 38 of 53 sources searched · 9,756 postings scanned
 
-## ✅ Pays $100/hr or more — 32 roles
+## ✅ Pays $100/hr or more — 29 roles
 
 |  | Company | Role | Pay | Type | Location | Posted |
 |---|---|---|---|---|---|---|
@@ -11,9 +11,6 @@ Updated **2026-12-16 05:06 UTC** · 38 of 53 sources searched · 11,663 postings
 |  | Prolific | [Cardiologists (Freelance - Remote)](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4883924101) | $48–$200/hr | flexible | 63 listings · Remote | 2026-06-04 |
 |  | Prolific | [Ophthalmologists (Freelance - Remote)](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4884392101) | $48–$200/hr | flexible | 29 listings · Remote | 2026-06-05 |
 |  | Prolific | [Pathologists (Freelance - Remote)](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4883871101) | $48–$200/hr | flexible | 66 listings · Remote | 2026-06-04 |
-|  | Counsel Health | [Physician, Virtual Care (Evenings/Weekends, IMLC Required)](https://jobs.ashbyhq.com/counsel/fb46b812-ee06-4ff3-82f3-fa5de0e77203) | $125–$170/hr | Contract | Remote - US | 2026-05-13 |
-|  | Counsel Health | [Physician, Virtual Care (Part-Time, IMLC Required)](https://jobs.ashbyhq.com/counsel/f3cbda4f-5db9-44e0-b8d2-b32200ffaf1f) | $125–$170/hr | Contract | Remote - US | 2026-05-13 |
-| 🆕 | OpenTrain AI (medical jobs) | [Medical Expert, Dermatology (USA)](https://www.opentrain.ai/jobs/medical-expert-dermatology--cmx3pfrzw003y08i901fxifpx/) | $170/hr | flexible |  | — |
 |  | OpenTrain AI | [Cardiologist (Cardiology AI Content Review)](https://www.opentrain.ai/jobs/cardiology-ai-clinical-reviewer--cmxgofier005s07jm2b428is2/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
 |  | OpenTrain AI | [General Surgeon AI Evaluation Expert](https://www.opentrain.ai/jobs/general-surgery-ai-evaluation-expert--cmx6obmru000f07jugber22fi/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-02 |
 |  | OpenTrain AI | [Infectious Disease Physician](https://www.opentrain.ai/jobs/infectious-disease-ai-clinical-reviewer--cmx3rbbhc000b08lbd7qlpbl9/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-11-30 |

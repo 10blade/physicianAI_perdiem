@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-16T05:06:26Z",
+  "updated": "2026-12-16T20:21:52Z",
   "min_hourly_usd": 100.0,
   "pay_rule": "top",
   "partial_run": false,
   "counts": {
-    "qualified": 32,
+    "qualified": 29,
     "pay_unlisted": 10,
-    "new_qualified": 1,
+    "new_qualified": 0,
     "new_pay_unlisted": 0,
     "sources_ok": 38,
     "sources_failed": 1,
-    "postings_scanned": 11663
+    "postings_scanned": 9756
   },
   "jobs": [
     {
@@ -144,90 +144,6 @@
       "via": "",
       "physician_terms": [
         "Pathologists"
-      ]
-    },
-    {
-      "company": "Counsel Health",
-      "title": "Physician, Virtual Care (Evenings/Weekends, IMLC Required)",
-      "url": "https://jobs.ashbyhq.com/counsel/fb46b812-ee06-4ff3-82f3-fa5de0e77203",
-      "status": "qualified",
-      "pay": "$125–$170/hr",
-      "pay_min_hourly": 125.0,
-      "pay_max_hourly": 170.0,
-      "pay_basis": "hour",
-      "pay_quote": "$125-$170/hour",
-      "employment_type": "Contract",
-      "location": "Remote - US",
-      "listings": 1,
-      "remote": true,
-      "posted": "2026-05-13",
-      "first_seen": "2026-11-04",
-      "new": false,
-      "category": "Health AI",
-      "source": "ashby:counsel",
-      "via": "",
-      "physician_terms": [
-        "Physician",
-        "physicians",
-        "Medical Licensure",
-        "residency",
-        "Emergency Medicine",
-        "clinician"
-      ]
-    },
-    {
-      "company": "Counsel Health",
-      "title": "Physician, Virtual Care (Part-Time, IMLC Required)",
-      "url": "https://jobs.ashbyhq.com/counsel/f3cbda4f-5db9-44e0-b8d2-b32200ffaf1f",
-      "status": "qualified",
-      "pay": "$125–$170/hr",
-      "pay_min_hourly": 125.0,
-      "pay_max_hourly": 170.0,
-      "pay_basis": "hour",
-      "pay_quote": "$140 – $155 per hour; $140 - $155 per hour; $125-$170/hour",
-      "employment_type": "Contract",
-      "location": "Remote - US",
-      "listings": 1,
-      "remote": true,
-      "posted": "2026-05-13",
-      "first_seen": "2026-11-04",
-      "new": false,
-      "category": "Health AI",
-      "source": "ashby:counsel",
-      "via": "",
-      "physician_terms": [
-        "Physician",
-        "physicians",
-        "Medical Licensure",
-        "residency",
-        "Emergency Medicine",
-        "clinician"
-      ]
-    },
-    {
-      "company": "OpenTrain AI (medical jobs)",
-      "title": "Medical Expert, Dermatology (USA)",
-      "url": "https://www.opentrain.ai/jobs/medical-expert-dermatology--cmx3pfrzw003y08i901fxifpx/",
-      "status": "qualified",
-      "pay": "$170/hr",
-      "pay_min_hourly": 170.0,
-      "pay_max_hourly": 170.0,
-      "pay_basis": "hour",
-      "pay_quote": "$170 per hour; $170/hr",
-      "employment_type": "",
-      "location": "",
-      "listings": 1,
-      "remote": null,
-      "posted": "",
-      "first_seen": "2026-12-16",
-      "new": true,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Dermatology",
-        "Medical Expert",
-        "Medical"
       ]
     },
     {
@@ -484,7 +400,7 @@
       "pay_min_hourly": 10.0,
       "pay_max_hourly": 140.0,
       "pay_basis": "hour",
-      "pay_quote": "$10 /hr; $10/hr; $15/hr; $50/hr; $25/hr; $30/hr; $20/hr; $40/hr; $140/hr; $14/hr; $10 to $30 an hour; $50 /hr; $25 /hr; $15 /hr; $36/hr",
+      "pay_quote": "$10 /hr; $10/hr; $15/hr; $50/hr; $25/hr; $30/hr; $20/hr; $40/hr; $140/hr; $14/hr; $12/hr; $10 to $30 an hour; $50 /hr; $30 /hr; $25 /hr; $15 /hr; $36/hr",
       "employment_type": "",
       "location": "",
       "listings": 1,
@@ -1153,6 +1069,32 @@
         "residency",
         "MD",
         "MD or DO"
+      ]
+    },
+    {
+      "company": "Anthropic",
+      "title": "Research Scientist, Life Sciences (Infectious Disease)",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512426008",
+      "status": "salaried",
+      "pay": "≈$144.23–$153.85/hr (annual rate)",
+      "pay_min_hourly": 144.23,
+      "pay_max_hourly": 153.85,
+      "pay_basis": "year",
+      "pay_quote": "Annual Salary: <p>The annual compensation range for this role is listed below.&nbsp;</p>\n<p>For sales roles, the range provided is the role’s On Target Earnings",
+      "employment_type": "",
+      "location": "San Francisco, CA | New York City, NY",
+      "listings": 1,
+      "remote": null,
+      "posted": "2026-12-16",
+      "first_seen": "",
+      "new": false,
+      "category": "AI lab",
+      "source": "greenhouse:anthropic",
+      "via": "",
+      "physician_terms": [
+        "Infectious Disease",
+        "MD",
+        "infectious disease"
       ]
     },
     {
