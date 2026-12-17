@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-16T20:21:52Z",
+  "updated": "2026-12-17T17:15:44Z",
   "min_hourly_usd": 100.0,
   "pay_rule": "top",
   "partial_run": false,
   "counts": {
-    "qualified": 29,
+    "qualified": 30,
     "pay_unlisted": 10,
-    "new_qualified": 0,
+    "new_qualified": 3,
     "new_pay_unlisted": 0,
     "sources_ok": 38,
     "sources_failed": 1,
-    "postings_scanned": 9756
+    "postings_scanned": 9741
   },
   "jobs": [
     {
       "company": "Turing",
-      "title": "Dermatologist",
-      "url": "https://turing.betterteam.com/dermatologist-20",
+      "title": "Remote Dermatologist",
+      "url": "https://turing.betterteam.com/remote-dermatologist-25",
       "status": "qualified",
       "pay": "$200–$300/hr",
       "pay_min_hourly": 200.0,
@@ -27,8 +27,8 @@
       "location": "Remote (New York, New York, US)",
       "listings": 1,
       "remote": true,
-      "posted": "2026-12-14",
-      "first_seen": "2026-11-09",
+      "posted": "2026-12-17",
+      "first_seen": "2026-11-05",
       "new": false,
       "category": "AI expert platform",
       "source": "page:turing.betterteam.com",
@@ -45,8 +45,8 @@
     },
     {
       "company": "Turing",
-      "title": "Medical Experts",
-      "url": "https://turing.betterteam.com/medical-experts",
+      "title": "Remote Medical Experts",
+      "url": "https://turing.betterteam.com/remote-medical-experts-4",
       "status": "qualified",
       "pay": "$200–$300/hr",
       "pay_min_hourly": 200.0,
@@ -57,8 +57,8 @@
       "location": "Remote (Seattle, Washington, US)",
       "listings": 1,
       "remote": true,
-      "posted": "2026-12-14",
-      "first_seen": "2026-12-15",
+      "posted": "2026-12-17",
+      "first_seen": "2026-12-08",
       "new": false,
       "category": "AI expert platform",
       "source": "page:turing.betterteam.com",
@@ -72,6 +72,62 @@
         "MBBS",
         "MD",
         "clinicians"
+      ]
+    },
+    {
+      "company": "OpenTrain AI",
+      "title": "Otolaryngologist AI Evaluation Expert",
+      "url": "https://www.opentrain.ai/jobs/otolaryngology-ai-evaluation-expert--cmxqngkfo009o07l8a2rd08k9/",
+      "status": "qualified",
+      "pay": "up to $250/hr",
+      "pay_min_hourly": null,
+      "pay_max_hourly": 250.0,
+      "pay_basis": "hour",
+      "pay_quote": "None–250 USD per hour; $250 per hour",
+      "employment_type": "CONTRACTOR",
+      "location": "Remote (United States)",
+      "listings": 1,
+      "remote": true,
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-17",
+      "new": true,
+      "category": "AI expert platform",
+      "source": "page:www.opentrain.ai",
+      "via": "",
+      "physician_terms": [
+        "Otolaryngologist",
+        "medical degree",
+        "residency",
+        "MD",
+        "otolaryngology"
+      ]
+    },
+    {
+      "company": "OpenTrain AI",
+      "title": "Urologist AI Evaluation Expert",
+      "url": "https://www.opentrain.ai/jobs/urology-ai-evaluation-expert--cmxqngkop009s07l8lr9072vo/",
+      "status": "qualified",
+      "pay": "up to $200/hr",
+      "pay_min_hourly": null,
+      "pay_max_hourly": 200.0,
+      "pay_basis": "hour",
+      "pay_quote": "None–200 USD per hour; $200 per hour",
+      "employment_type": "CONTRACTOR",
+      "location": "Remote (United States)",
+      "listings": 1,
+      "remote": true,
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-17",
+      "new": true,
+      "category": "AI expert platform",
+      "source": "page:www.opentrain.ai",
+      "via": "",
+      "physician_terms": [
+        "Urologist",
+        "medical degree",
+        "residency",
+        "MD",
+        "urology"
       ]
     },
     {
@@ -197,34 +253,6 @@
         "Surgeon",
         "residency",
         "General Surgery",
-        "clinical practice"
-      ]
-    },
-    {
-      "company": "OpenTrain AI",
-      "title": "Infectious Disease Physician",
-      "url": "https://www.opentrain.ai/jobs/infectious-disease-ai-clinical-reviewer--cmx3rbbhc000b08lbd7qlpbl9/",
-      "status": "qualified",
-      "pay": "$100–$150/hr",
-      "pay_min_hourly": 100.0,
-      "pay_max_hourly": 150.0,
-      "pay_basis": "hour",
-      "pay_quote": "100–150 USD per hour; $100 to $150 per hour",
-      "employment_type": "CONTRACTOR, PART_TIME",
-      "location": "Remote (United Arab Emirates / Argentina / Austria / Bangladesh / Belgium / Bahrain / Brazil / Canada / Switzerland / Chile / Colombia / Germany / Denmark / Algeria / Egypt / Spain / France / United Kingdom / Ghana / Greece / Indonesia / India / Italy / Jordan / Japan / Kenya / Kyrgyzstan / Kuwait / Kazakhstan / Lebanon / Sri Lanka / Morocco / Mexico / Malaysia / Nigeria / Netherlands / Oman / Peru / Philippines / Pakistan / Palestine / Portugal / Qatar / Saudi Arabia / Singapore / Thailand / Tunisia / Taiwan / United States / Uzbekistan / Vietnam / South Africa)",
-      "listings": 1,
-      "remote": true,
-      "posted": "2026-11-30",
-      "first_seen": "2026-12-05",
-      "new": false,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Physician",
-        "Infectious Disease",
-        "residency",
-        "infectious disease",
         "clinical practice"
       ]
     },
@@ -751,7 +779,7 @@
     },
     {
       "company": "OpenTrain AI",
-      "title": "General Physician Medical AI Training",
+      "title": "General Physician Medical Documentation AI Training",
       "url": "https://www.opentrain.ai/jobs/medical-documentation-ai-training-physician--cmxo969vi000208jq0uh1arq3/",
       "status": "qualified",
       "pay": "$80–$100/hr",
@@ -764,8 +792,8 @@
       "listings": 1,
       "remote": true,
       "posted": "2026-12-15",
-      "first_seen": "2026-12-15",
-      "new": false,
+      "first_seen": "2026-12-17",
+      "new": true,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -775,7 +803,7 @@
         "MD",
         "MD or DO",
         "family medicine",
-        "Clinical experience"
+        "clinical practice"
       ]
     },
     {
