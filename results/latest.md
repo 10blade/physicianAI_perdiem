@@ -1,15 +1,15 @@
 # Physician AI tasks paying $100+/hr
 
-Updated **2026-12-17 17:15 UTC** · 38 of 53 sources searched · 9,741 postings scanned
+Updated **2026-12-18 16:51 UTC** · 38 of 53 sources searched · 10,591 postings scanned
 
-## ✅ Pays $100/hr or more — 30 roles
+## ✅ Pays $100/hr or more — 31 roles
 
 |  | Company | Role | Pay | Type | Location | Posted |
 |---|---|---|---|---|---|---|
 |  | Turing | [Remote Dermatologist](https://turing.betterteam.com/remote-dermatologist-25) | $200–$300/hr | CONTRACTOR | Remote (New York, New York, US) | 2026-12-17 |
 |  | Turing | [Remote Medical Experts](https://turing.betterteam.com/remote-medical-experts-4) | $200–$300/hr | CONTRACTOR | Remote (Seattle, Washington, US) | 2026-12-17 |
-| 🆕 | OpenTrain AI | [Otolaryngologist AI Evaluation Expert](https://www.opentrain.ai/jobs/otolaryngology-ai-evaluation-expert--cmxqngkfo009o07l8a2rd08k9/) | up to $250/hr | CONTRACTOR | Remote (United States) | 2026-12-16 |
-| 🆕 | OpenTrain AI | [Urologist AI Evaluation Expert](https://www.opentrain.ai/jobs/urology-ai-evaluation-expert--cmxqngkop009s07l8lr9072vo/) | up to $200/hr | CONTRACTOR | Remote (United States) | 2026-12-16 |
+|  | OpenTrain AI | [Otolaryngologist AI Evaluation Expert](https://www.opentrain.ai/jobs/otolaryngology-ai-evaluation-expert--cmxqngkfo009o07l8a2rd08k9/) | up to $250/hr | CONTRACTOR | Remote (United States) | 2026-12-16 |
+|  | OpenTrain AI | [Urologist AI Evaluation Expert](https://www.opentrain.ai/jobs/urology-ai-evaluation-expert--cmxqngkop009s07l8lr9072vo/) | up to $200/hr | CONTRACTOR | Remote (United States) | 2026-12-16 |
 |  | Prolific | [Cardiologists (Freelance - Remote)](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4883924101) | $48–$200/hr | flexible | 63 listings · Remote | 2026-06-04 |
 |  | Prolific | [Ophthalmologists (Freelance - Remote)](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4884392101) | $48–$200/hr | flexible | 29 listings · Remote | 2026-06-05 |
 |  | Prolific | [Pathologists (Freelance - Remote)](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4883871101) | $48–$200/hr | flexible | 66 listings · Remote | 2026-06-04 |
@@ -34,8 +34,9 @@ Updated **2026-12-17 17:15 UTC** · 38 of 53 sources searched · 9,741 postings 
 |  | OpenTrain AI | [Family Medicine Hospitalist (English)](https://www.opentrain.ai/jobs/family-medicine-hospitalist--cmxfecnyc008o08jxq4co483l/) | $80–$115/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
 |  | OpenTrain AI | [Internal Medicine Hospitalist AI Training Reviewer](https://www.opentrain.ai/jobs/internal-medicine-hospitalist-ai-training-reviewer--cmxfecnj2008d08jxbe56qaw6/) | $80–$115/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
 |  | OpenTrain AI | [Critical Care Physician (Intensivist)](https://www.opentrain.ai/jobs/critical-care-physician-ai-evaluation-expert--cmx6obm9k000507ju8zgayfai/) | $80–$100/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-02 |
-| 🆕 | OpenTrain AI | [General Physician Medical Documentation AI Training](https://www.opentrain.ai/jobs/medical-documentation-ai-training-physician--cmxo969vi000208jq0uh1arq3/) | $80–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-15 |
+|  | OpenTrain AI | [General Physician Medical Documentation AI Training](https://www.opentrain.ai/jobs/medical-documentation-ai-training-physician--cmxo969vi000208jq0uh1arq3/) | $80–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-15 |
 |  | OpenTrain AI | [Pathologist Medical Data Annotation Expert](https://www.opentrain.ai/jobs/pathology-data-annotation-expert--cmxenjdqt009o08jvrnez5inf/) | $80–$100/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-08 |
+| 🆕 | OpenTrain AI | [Primary Care Physician AI Evaluation Expert](https://www.opentrain.ai/jobs/primary-care-physician-ai-evaluation-expert--cmxr0tjnj00az08icz2kxdq5e/) | $70–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-17 |
 
 🆕 = new since the last run. Pay is copied from the posting; a role counts when the top of the posted range reaches $100/hr. ≈ marks an hourly estimate converted from a daily (÷8) or annual (÷2,080) figure.
 

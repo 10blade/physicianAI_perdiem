@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-17T17:15:44Z",
+  "updated": "2026-12-18T16:51:22Z",
   "min_hourly_usd": 100.0,
   "pay_rule": "top",
   "partial_run": false,
   "counts": {
-    "qualified": 30,
+    "qualified": 31,
     "pay_unlisted": 10,
-    "new_qualified": 3,
+    "new_qualified": 1,
     "new_pay_unlisted": 0,
     "sources_ok": 38,
     "sources_failed": 1,
-    "postings_scanned": 9741
+    "postings_scanned": 10591
   },
   "jobs": [
     {
@@ -90,7 +90,7 @@
       "remote": true,
       "posted": "2026-12-16",
       "first_seen": "2026-12-17",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -118,7 +118,7 @@
       "remote": true,
       "posted": "2026-12-16",
       "first_seen": "2026-12-17",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -428,7 +428,7 @@
       "pay_min_hourly": 10.0,
       "pay_max_hourly": 140.0,
       "pay_basis": "hour",
-      "pay_quote": "$10 /hr; $10/hr; $15/hr; $50/hr; $25/hr; $30/hr; $20/hr; $40/hr; $140/hr; $14/hr; $12/hr; $10 to $30 an hour; $50 /hr; $30 /hr; $25 /hr; $15 /hr; $36/hr",
+      "pay_quote": "$10 /hr; $10/hr; $15/hr; $25/hr; $30/hr; $20/hr; $140/hr; $14/hr; $12/hr; $10 to $30 an hour; $30 /hr; $25 /hr; $20 /hr; $15 /hr; $36/hr",
       "employment_type": "",
       "location": "",
       "listings": 1,
@@ -793,7 +793,7 @@
       "remote": true,
       "posted": "2026-12-15",
       "first_seen": "2026-12-17",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -830,6 +830,34 @@
         "Pathologist",
         "Medical",
         "pathology"
+      ]
+    },
+    {
+      "company": "OpenTrain AI",
+      "title": "Primary Care Physician AI Evaluation Expert",
+      "url": "https://www.opentrain.ai/jobs/primary-care-physician-ai-evaluation-expert--cmxr0tjnj00az08icz2kxdq5e/",
+      "status": "qualified",
+      "pay": "$70–$100/hr",
+      "pay_min_hourly": 70.0,
+      "pay_max_hourly": 100.0,
+      "pay_basis": "hour",
+      "pay_quote": "70–100 USD per hour; $70 to $100 per hour",
+      "employment_type": "CONTRACTOR, PART_TIME",
+      "location": "Remote (United States)",
+      "listings": 1,
+      "remote": true,
+      "posted": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "new": true,
+      "category": "AI expert platform",
+      "source": "page:www.opentrain.ai",
+      "via": "",
+      "physician_terms": [
+        "Physician",
+        "Primary Care",
+        "physician",
+        "primary care",
+        "clinical experience"
       ]
     },
     {
