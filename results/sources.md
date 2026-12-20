@@ -1,16 +1,16 @@
 # Sources searched
 
-Run of 2026-12-19 15:57 UTC. "Matches" counts physician postings that made the report (before repeats across sources and locations are merged).
+Run of 2026-12-20 16:15 UTC. "Matches" counts physician postings that made the report (before repeats across sources and locations are merged).
 
 | Source | Board or page | Status | Postings | Matches | Note |
 |---|---|---|---|---|---|
-| 24-MAG (careers page) | https://www.careers-page.com/24-mag | ✅ ok | 0 | 0 | no job links found (the page may need JavaScript); check it by hand |
+| 24-MAG (careers page) | https://www.careers-page.com/24-mag | ✅ ok | 1 | 1 | 1 physician-looking links, 1 opened |
 | Abridge | ashby:abridge | ✅ ok | 36 | 0 | auto-detected |
 | AfterQuery | ashby:afterquery | ✅ ok | 41 | 0 | auto-detected |
 | Akido Labs | greenhouse:akidolabs | ✅ ok | 29 | 0 | auto-detected |
 | Alignerr | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-16) |
 | Ambience Healthcare | ashby:ambiencehealthcare | ✅ ok | 18 | 0 | auto-detected |
-| Anthropic | greenhouse:anthropic | ✅ ok | 726 | 0 |  |
+| Anthropic | greenhouse:anthropic | ✅ ok | 725 | 0 |  |
 | Atropos Health | ashby:atroposhealth | ✅ ok | 1 | 0 | auto-detected |
 | Centaur Labs | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-16) |
 | Cleerly | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-16) |
@@ -36,7 +36,7 @@ Run of 2026-12-19 15:57 UTC. "Matches" counts physician postings that made the r
 | Nabla | ashby:nabla | ✅ ok | 11 | 0 | auto-detected |
 | Navina | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-16) |
 | Notable Health | ashby:notable | ✅ ok | 10 | 0 | auto-detected |
-| OpenAI | ashby:openai | ✅ ok | 907 | 0 |  |
+| OpenAI | ashby:openai | ✅ ok | 904 | 0 |  |
 | OpenEvidence | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-18) |
 | OpenTrain AI (medical jobs) | https://www.opentrain.ai/jobs/category/medical-health/ | ✅ ok | 33 | 18 | 33 physician-looking links, 25 opened |
 | Pareto AI | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-16) |
@@ -51,7 +51,7 @@ Run of 2026-12-19 15:57 UTC. "Matches" counts physician postings that made the r
 | SuperAnnotate | lever:superannotate | ✅ ok | 1 | 0 | auto-detected |
 | Surge AI | ashby:surge-ai | ✅ ok | 35 | 0 | auto-detected |
 | Tempus | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-16) |
-| Toloka AI | workable:toloka-ai | ✅ ok | 2,979 | 0 |  |
+| Toloka AI | workable:toloka-ai | ✅ ok | 3,104 | 0 |  |
 | Truveta | greenhouse:truveta | ✅ ok | 35 | 0 | auto-detected |
 | Turing | greenhouse:turing | ✅ ok | 27 | 0 | auto-detected |
 | Turing (careers page) | https://turing.betterteam.com/ | ✅ ok | 6 | 4 | 6 physician-looking links, 6 opened |
