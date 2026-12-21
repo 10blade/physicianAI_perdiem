@@ -2,7 +2,7 @@
 
 |  | Company | Role | Pay | Type | Location | Posted |
 |---|---|---|---|---|---|---|
-| 🆕 | 24-MAG (careers page) | [Remote \| Primary Care Physician — $70–$100/hour](https://www.careers-page.com/24-mag/job/V67R3876) | $70–$100/hr | flexible |  | — |
-| 🆕 | OpenTrain AI | [Outpatient Primary Care AI Review Physician](https://www.opentrain.ai/jobs/primary-care-clinical-ai-review-physician--cmxtg9a43001i07jvjahb1myo/) | $70–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-18 |
+| 🆕 | OpenTrain AI | [Family Physician AI Clinical Reviewer](https://www.opentrain.ai/jobs/family-physician-ai-clinical-reviewer--cmxxk1awr00fq08kxwythrq4o/) | $70–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-21 |
+| 🆕 | OpenTrain AI | [Internal Medicine Physician Care Gap Review](https://www.opentrain.ai/jobs/internal-medicine-care-gap-review-physician--cmxxk1bah00g008kxifo0rb8j/) | $70–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-21 |
 
 Full list: [results/latest.md](https://github.com/10blade/physicianAI_perdiem/blob/main/results/latest.md)
