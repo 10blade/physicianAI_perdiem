@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-21T20:21:14Z",
+  "updated": "2026-12-22T18:03:41Z",
   "min_hourly_usd": 100.0,
   "pay_rule": "top",
   "partial_run": false,
   "counts": {
-    "qualified": 28,
+    "qualified": 29,
     "pay_unlisted": 10,
-    "new_qualified": 2,
+    "new_qualified": 1,
     "new_pay_unlisted": 0,
     "sources_ok": 38,
     "sources_failed": 1,
-    "postings_scanned": 10785
+    "postings_scanned": 11729
   },
   "jobs": [
     {
@@ -298,6 +298,37 @@
         "Doctors",
         "Medical Doctors",
         "clinical experience"
+      ]
+    },
+    {
+      "company": "24-MAG",
+      "title": "Remote | Medical Doctor / Physician (Mexico Only) — $140/hour",
+      "url": "https://www.careers-page.com/24-mag/job/4R7W4VXV",
+      "status": "qualified",
+      "pay": "$140/hr",
+      "pay_min_hourly": 140.0,
+      "pay_max_hourly": 140.0,
+      "pay_basis": "hour",
+      "pay_quote": "$140/hour",
+      "employment_type": "OTHER",
+      "location": "New York, United States",
+      "listings": 1,
+      "remote": null,
+      "posted": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "new": true,
+      "category": "Recruiter",
+      "source": "page:www.careers-page.com",
+      "via": "",
+      "physician_terms": [
+        "Physician",
+        "Doctor",
+        "Medical",
+        "physicians",
+        "Medical Doctors",
+        "residency",
+        "MD",
+        "Internal Medicine"
       ]
     },
     {
@@ -648,7 +679,7 @@
       "remote": true,
       "posted": "2026-12-21",
       "first_seen": "2026-12-21",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -705,7 +736,7 @@
       "remote": true,
       "posted": "2026-12-21",
       "first_seen": "2026-12-21",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
