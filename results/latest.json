@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T18:03:41Z",
+  "updated": "2026-12-23T18:00:08Z",
   "min_hourly_usd": 100.0,
   "pay_rule": "top",
   "partial_run": false,
@@ -10,7 +10,7 @@
     "new_pay_unlisted": 0,
     "sources_ok": 38,
     "sources_failed": 1,
-    "postings_scanned": 11729
+    "postings_scanned": 11990
   },
   "jobs": [
     {
@@ -311,12 +311,12 @@
       "pay_basis": "hour",
       "pay_quote": "$140/hour",
       "employment_type": "OTHER",
-      "location": "New York, United States",
+      "location": "Mexico City, Mexico",
       "listings": 1,
       "remote": null,
       "posted": "2026-12-22",
       "first_seen": "2026-12-22",
-      "new": true,
+      "new": false,
       "category": "Recruiter",
       "source": "page:www.careers-page.com",
       "via": "",
@@ -329,33 +329,6 @@
         "residency",
         "MD",
         "Internal Medicine"
-      ]
-    },
-    {
-      "company": "OpenTrain AI (medical jobs)",
-      "title": "Hire Medical Experts for AI Training",
-      "url": "https://www.opentrain.ai/hire/medical-experts/",
-      "status": "qualified",
-      "pay": "$10–$140/hr",
-      "pay_min_hourly": 10.0,
-      "pay_max_hourly": 140.0,
-      "pay_basis": "hour",
-      "pay_quote": "$10 /hr; $10/hr; $15/hr; $25/hr; $30/hr; $20/hr; $140/hr; $14/hr; $10 to $30 an hour; $30 /hr; $25 /hr; $20 /hr; $15 /hr; $36/hr",
-      "employment_type": "",
-      "location": "",
-      "listings": 1,
-      "remote": null,
-      "posted": "",
-      "first_seen": "2026-12-14",
-      "new": false,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Medical Experts",
-        "Medical",
-        "Physician",
-        "MD"
       ]
     },
     {
@@ -777,6 +750,32 @@
     },
     {
       "company": "OpenTrain AI",
+      "title": "Pediatric Clinician (Care Gap Review)",
+      "url": "https://www.opentrain.ai/jobs/pediatric-care-gap-review-clinician--cmxz2qrdb000f08jv32drcp07/",
+      "status": "qualified",
+      "pay": "$70–$100/hr",
+      "pay_min_hourly": 70.0,
+      "pay_max_hourly": 100.0,
+      "pay_basis": "hour",
+      "pay_quote": "70–100 USD per hour; $70 to $100 per hour",
+      "employment_type": "CONTRACTOR, PART_TIME",
+      "location": "Remote (United States)",
+      "listings": 1,
+      "remote": true,
+      "posted": "2026-12-22",
+      "first_seen": "2026-12-23",
+      "new": true,
+      "category": "AI expert platform",
+      "source": "page:www.opentrain.ai",
+      "via": "",
+      "physician_terms": [
+        "Clinician",
+        "medical licensure",
+        "Pediatrics"
+      ]
+    },
+    {
+      "company": "OpenTrain AI",
       "title": "Primary Care Physician AI Evaluation Expert",
       "url": "https://www.opentrain.ai/jobs/primary-care-physician-ai-evaluation-expert--cmxr0tjnj00az08icz2kxdq5e/",
       "status": "qualified",
@@ -1011,7 +1010,7 @@
     {
       "company": "Akido Labs",
       "title": "Primary Care Physician (Rhode Island Primary Care Medical Group)",
-      "url": "https://job-boards.greenhouse.io/akidolabs/jobs/4733941006",
+      "url": "https://job-boards.greenhouse.io/akidolabs/jobs/4728977006",
       "status": "salaried",
       "pay": "≈$120.19–$132.21/hr (annual rate)",
       "pay_min_hourly": 120.19,
@@ -1022,7 +1021,7 @@
       "location": "Rhode Island",
       "listings": 1,
       "remote": null,
-      "posted": "2026-12-03",
+      "posted": "2026-11-11",
       "first_seen": "",
       "new": false,
       "category": "Health AI",
@@ -1094,6 +1093,68 @@
         "Infectious Disease",
         "MD",
         "infectious disease"
+      ]
+    },
+    {
+      "company": "Counsel Health",
+      "title": "Clinical AI Lead",
+      "url": "https://jobs.ashbyhq.com/counsel/9ed6c2a7-fbd1-40d0-acfa-59e01d6c5bb4",
+      "status": "salaried",
+      "pay": "≈$120.19/hr (annual rate)",
+      "pay_min_hourly": 120.19,
+      "pay_max_hourly": 120.19,
+      "pay_basis": "year",
+      "pay_quote": "$250K",
+      "employment_type": "FullTime",
+      "location": "Remote - US",
+      "listings": 1,
+      "remote": true,
+      "posted": "2026-12-23",
+      "first_seen": "",
+      "new": false,
+      "category": "Health AI",
+      "source": "ashby:counsel",
+      "via": "",
+      "physician_terms": [
+        "Clinical",
+        "physicians",
+        "medical license",
+        "residency",
+        "MD",
+        "MD or DO",
+        "Family Medicine",
+        "clinician"
+      ]
+    },
+    {
+      "company": "Counsel Health",
+      "title": "Medical Director, Women’s Health",
+      "url": "https://jobs.ashbyhq.com/counsel/69fd8440-cb85-4baf-804a-c4948063ac28",
+      "status": "salaried",
+      "pay": "≈$125/hr (annual rate)",
+      "pay_min_hourly": 125.0,
+      "pay_max_hourly": 125.0,
+      "pay_basis": "year",
+      "pay_quote": "$260K",
+      "employment_type": "FullTime",
+      "location": "Remote - US",
+      "listings": 1,
+      "remote": true,
+      "posted": "2026-12-23",
+      "first_seen": "",
+      "new": false,
+      "category": "Health AI",
+      "source": "ashby:counsel",
+      "via": "",
+      "physician_terms": [
+        "Medical Director",
+        "Medical",
+        "Health",
+        "physicians",
+        "medical license",
+        "MD",
+        "MD or DO",
+        "Obstetrics"
       ]
     },
     {

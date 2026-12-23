@@ -1,6 +1,6 @@
 # Physician AI tasks paying $100+/hr
 
-Updated **2026-12-22 18:03 UTC** · 38 of 53 sources searched · 11,729 postings scanned
+Updated **2026-12-23 18:00 UTC** · 38 of 53 sources searched · 11,990 postings scanned
 
 ## ✅ Pays $100/hr or more — 29 roles
 
@@ -17,8 +17,7 @@ Updated **2026-12-22 18:03 UTC** · 38 of 53 sources searched · 11,729 postings
 |  | Prolific | [AI Training - Doctors who hold an advanced degree in non-medical field](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5057049101) | $150/hr | flexible | Remote | 2026-12-02 |
 |  | Prolific | [AI Training - Physicians who hold an advanced degree in non-medical field](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5057137101) | $150/hr | flexible | Remote | 2026-12-02 |
 |  | Prolific | [Doctors - AI Training](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4854898101) | $80–$150/hr | flexible | 45 listings · Remote | 2026-04-29 |
-| 🆕 | 24-MAG | [Remote \| Medical Doctor / Physician (Mexico Only) — $140/hour](https://www.careers-page.com/24-mag/job/4R7W4VXV) | $140/hr | OTHER | New York, United States | 2026-12-22 |
-|  | OpenTrain AI (medical jobs) | [Hire Medical Experts for AI Training](https://www.opentrain.ai/hire/medical-experts/) | $10–$140/hr | flexible |  | — |
+|  | 24-MAG | [Remote \| Medical Doctor / Physician (Mexico Only) — $140/hour](https://www.careers-page.com/24-mag/job/4R7W4VXV) | $140/hr | OTHER | Mexico City, Mexico | 2026-12-22 |
 |  | Prolific | [AI Research Participants - United States (Remote) — 70 roles incl. Physicians, Family Med…](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5019381101) | $130+/hr | flexible | 70 listings · Remote; United States | 2026-10-29 |
 |  | Prolific | [AI Research Participants - United States — 14 roles incl. Cardiologist, Critical Care Phy…](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5020499101) | $130+/hr | flexible | 28 listings · Remote; United States | 2026-10-29 |
 |  | Prolific | [AI Training - Improving AI Trust and Safety - United States (Remote) — 46 roles incl. Phy…](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5040417101) | $130+/hr | flexible | 46 listings · Remote | 2026-11-18 |
@@ -34,6 +33,7 @@ Updated **2026-12-22 18:03 UTC** · 38 of 53 sources searched · 11,729 postings
 |  | OpenTrain AI | [General Physician Medical Documentation AI Training](https://www.opentrain.ai/jobs/medical-documentation-ai-training-physician--cmxo969vi000208jq0uh1arq3/) | $80–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-15 |
 |  | OpenTrain AI | [Internal Medicine Physician Care Gap Review](https://www.opentrain.ai/jobs/internal-medicine-care-gap-review-physician--cmxxk1bah00g008kxifo0rb8j/) | $70–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-21 |
 |  | OpenTrain AI | [Outpatient Primary Care AI Review Physician](https://www.opentrain.ai/jobs/primary-care-clinical-ai-review-physician--cmxtg9a43001i07jvjahb1myo/) | $70–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-18 |
+| 🆕 | OpenTrain AI | [Pediatric Clinician (Care Gap Review)](https://www.opentrain.ai/jobs/pediatric-care-gap-review-clinician--cmxz2qrdb000f08jv32drcp07/) | $70–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-22 |
 |  | OpenTrain AI | [Primary Care Physician AI Evaluation Expert](https://www.opentrain.ai/jobs/primary-care-physician-ai-evaluation-expert--cmxr0tjnj00az08icz2kxdq5e/) | $70–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-17 |
 
 🆕 = new since the last run. Pay is copied from the posting; a role counts when the top of the posted range reaches $100/hr. ≈ marks an hourly estimate converted from a daily (÷8) or annual (÷2,080) figure.

@@ -2,6 +2,6 @@
 
 |  | Company | Role | Pay | Type | Location | Posted |
 |---|---|---|---|---|---|---|
-| 🆕 | 24-MAG | [Remote \| Medical Doctor / Physician (Mexico Only) — $140/hour](https://www.careers-page.com/24-mag/job/4R7W4VXV) | $140/hr | OTHER | New York, United States | 2026-12-22 |
+| 🆕 | OpenTrain AI | [Pediatric Clinician (Care Gap Review)](https://www.opentrain.ai/jobs/pediatric-care-gap-review-clinician--cmxz2qrdb000f08jv32drcp07/) | $70–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-22 |
 
 Full list: [results/latest.md](https://github.com/10blade/physicianAI_perdiem/blob/main/results/latest.md)
