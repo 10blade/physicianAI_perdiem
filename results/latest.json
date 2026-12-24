@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-23T18:00:08Z",
+  "updated": "2026-12-24T17:50:38Z",
   "min_hourly_usd": 100.0,
   "pay_rule": "top",
   "partial_run": false,
   "counts": {
     "qualified": 29,
-    "pay_unlisted": 10,
+    "pay_unlisted": 11,
     "new_qualified": 1,
-    "new_pay_unlisted": 0,
+    "new_pay_unlisted": 1,
     "sources_ok": 38,
     "sources_failed": 1,
-    "postings_scanned": 11990
+    "postings_scanned": 11988
   },
   "jobs": [
     {
@@ -301,37 +301,6 @@
       ]
     },
     {
-      "company": "24-MAG",
-      "title": "Remote | Medical Doctor / Physician (Mexico Only) — $140/hour",
-      "url": "https://www.careers-page.com/24-mag/job/4R7W4VXV",
-      "status": "qualified",
-      "pay": "$140/hr",
-      "pay_min_hourly": 140.0,
-      "pay_max_hourly": 140.0,
-      "pay_basis": "hour",
-      "pay_quote": "$140/hour",
-      "employment_type": "OTHER",
-      "location": "Mexico City, Mexico",
-      "listings": 1,
-      "remote": null,
-      "posted": "2026-12-22",
-      "first_seen": "2026-12-22",
-      "new": false,
-      "category": "Recruiter",
-      "source": "page:www.careers-page.com",
-      "via": "",
-      "physician_terms": [
-        "Physician",
-        "Doctor",
-        "Medical",
-        "physicians",
-        "Medical Doctors",
-        "residency",
-        "MD",
-        "Internal Medicine"
-      ]
-    },
-    {
       "company": "Prolific",
       "title": "AI Research Participants - United States (Remote) — 70 roles incl. Physicians, Family Medicine Physician, Telemedicine Physician",
       "url": "https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5019381101",
@@ -465,6 +434,32 @@
         "MD or DO",
         "internal medicine",
         "clinical experience"
+      ]
+    },
+    {
+      "company": "OpenTrain AI",
+      "title": "Healthcare Expert for AI Response Evaluation",
+      "url": "https://www.opentrain.ai/jobs/healthcare-expert--cmxn5i6ty000107l022xmtt8m/",
+      "status": "qualified",
+      "pay": "$60–$120/hr",
+      "pay_min_hourly": 60.0,
+      "pay_max_hourly": 120.0,
+      "pay_basis": "hour",
+      "pay_quote": "60–120 USD per hour; $60 to $120 per hour",
+      "employment_type": "CONTRACTOR",
+      "location": "Remote (Andorra / United Arab Emirates / Afghanistan / Antigua and Barbuda / Anguilla / Albania / Armenia / Angola / Antarctica / Argentina / American Samoa / Austria / Australia / Aruba / Åland Islands / Azerbaijan / Bosnia and Herzegovina / Barbados / Bangladesh / Belgium / Burkina Faso / Bulgaria / Bahrain / Burundi / Benin / Saint Barthélemy / Bermuda / Brunei / Bolivia / Bonaire, Sint Eustatius and Saba / Brazil / Bahamas / Bhutan / Bouvet Island / Botswana / Belarus / Belize / Canada / Cocos (Keeling) Islands / Congo (DRC) / Central African Republic / Congo (Republic) / Switzerland / Côte d’Ivoire / Cook Islands / Chile / Cameroon / China / Colombia / Costa Rica / Cuba / Cabo Verde / Curaçao / Christmas Island / Cyprus / Czechia / Germany / Djibouti / Denmark / Dominica / Dominican Republic / Algeria / Ecuador / Estonia / Egypt / Western Sahara / Eritrea / Spain / Ethiopia / Finland / Fiji / Falkland Islands (Malvinas) / Micronesia / Faroe Islands / France / Gabon / United Kingdom / Grenada / Georgia / French Guiana / Guernsey / Ghana / Gibraltar / Greenland / Gambia / Guinea / Guadeloupe / Equatorial Guinea / Greece / South Georgia and the South Sandwich Islands / Guatemala / Guam / Guinea-Bissau / Guyana / Hong Kong / Heard Island and McDonald Islands / Honduras / Croatia / Haiti / Hungary / Indonesia / Ireland / Israel / Isle of Man / India / British Indian Ocean Territory / Iraq / Iran / Iceland / Italy / Jersey / Jamaica / Jordan / Japan / Kenya / Kyrgyzstan / Cambodia / Kiribati / Comoros / Saint Kitts and Nevis / North Korea / South Korea / Kuwait / Cayman Islands / Kazakhstan / Laos / Lebanon / Saint Lucia / Liechtenstein / Sri Lanka / Liberia / Lesotho / Lithuania / Luxembourg / Latvia / Libya / Morocco / Monaco / Moldova / Montenegro / Saint Martin (French part) / Madagascar / Marshall Islands / North Macedonia / Mali / Myanmar / Mongolia / Macao / Northern Mariana Islands / Martinique / Mauritania / Montserrat / Malta / Mauritius / Maldives / Malawi / Mexico / Malaysia / Mozambique / Namibia / New Caledonia / Niger / Norfolk Island / Nigeria / Nicaragua / Netherlands / Norway / Nepal / Nauru / Niue / New Zealand / Oman / Panama / Peru / French Polynesia / Papua New Guinea / Philippines / Pakistan / Poland / Saint Pierre and Miquelon / Pitcairn / Puerto Rico / Palestine / Portugal / Palau / Paraguay / Qatar / Réunion / Romania / Serbia / Russia / Rwanda / Saudi Arabia / Solomon Islands / Seychelles / Sudan / Sweden / Singapore / Saint Helena, Ascension and Tristan da Cunha / Slovenia / Svalbard and Jan Mayen / Slovakia / Sierra Leone / San Marino / Senegal / Somalia / Suriname / South Sudan / Sao Tome and Principe / El Salvador / Sint Maarten (Dutch part) / Syria / Eswatini / Turks and Caicos Islands / Chad / French Southern Territories / Togo / Thailand / Tajikistan / Tokelau / Timor-Leste / Turkmenistan / Tunisia / Tonga / Türkiye / Trinidad and Tobago / Tuvalu / Taiwan / Tanzania / Ukraine / Uganda / United States Minor Outlying Islands / United States / Uruguay / Uzbekistan / Holy See / Saint Vincent and the Grenadines / Venezuela / Virgin Islands (British) / Virgin Islands (U.S.) / Vietnam / Vanuatu / Wallis and Futuna / Samoa / Yemen / Mayotte / South Africa / Zambia / Zimbabwe)",
+      "listings": 1,
+      "remote": true,
+      "posted": "2026-12-14",
+      "first_seen": "2026-12-24",
+      "new": true,
+      "category": "AI expert platform",
+      "source": "page:www.opentrain.ai",
+      "via": "",
+      "physician_terms": [
+        "Healthcare Expert",
+        "Healthcare",
+        "patient care"
       ]
     },
     {
@@ -764,7 +759,7 @@
       "remote": true,
       "posted": "2026-12-22",
       "first_seen": "2026-12-23",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -800,6 +795,32 @@
         "physician",
         "primary care",
         "clinical experience"
+      ]
+    },
+    {
+      "company": "OpenTrain AI",
+      "title": "Clinical Trial Review for Oncologists and Haematologists",
+      "url": "https://www.opentrain.ai/jobs/oncologists-and-haematologists-which-clinical-trials-would-you-raise-40-minutes--cmy1ji6uh000008k1l49qwyic/",
+      "status": "pay_unlisted",
+      "pay": "",
+      "pay_min_hourly": null,
+      "pay_max_hourly": null,
+      "pay_basis": "",
+      "pay_quote": "",
+      "employment_type": "CONTRACTOR, PART_TIME",
+      "location": "Remote (United States / Canada / United Kingdom / Ireland / Netherlands / Belgium / Germany / France / Spain / Italy / Switzerland / Australia)",
+      "listings": 1,
+      "remote": true,
+      "posted": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "new": true,
+      "category": "AI expert platform",
+      "source": "page:www.opentrain.ai",
+      "via": "",
+      "physician_terms": [
+        "Oncologists",
+        "Clinical",
+        "oncology"
       ]
     },
     {
@@ -1010,7 +1031,7 @@
     {
       "company": "Akido Labs",
       "title": "Primary Care Physician (Rhode Island Primary Care Medical Group)",
-      "url": "https://job-boards.greenhouse.io/akidolabs/jobs/4728977006",
+      "url": "https://job-boards.greenhouse.io/akidolabs/jobs/4738544006",
       "status": "salaried",
       "pay": "≈$120.19–$132.21/hr (annual rate)",
       "pay_min_hourly": 120.19,
@@ -1021,7 +1042,7 @@
       "location": "Rhode Island",
       "listings": 1,
       "remote": null,
-      "posted": "2026-11-11",
+      "posted": "2026-12-23",
       "first_seen": "",
       "new": false,
       "category": "Health AI",
