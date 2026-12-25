@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-24T17:50:38Z",
+  "updated": "2026-12-25T17:51:52Z",
   "min_hourly_usd": 100.0,
   "pay_rule": "top",
   "partial_run": false,
   "counts": {
     "qualified": 29,
     "pay_unlisted": 11,
-    "new_qualified": 1,
+    "new_qualified": 0,
     "new_pay_unlisted": 1,
     "sources_ok": 38,
     "sources_failed": 1,
-    "postings_scanned": 11988
+    "postings_scanned": 11724
   },
   "jobs": [
     {
@@ -452,7 +452,7 @@
       "remote": true,
       "posted": "2026-12-14",
       "first_seen": "2026-12-24",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -488,6 +488,35 @@
         "Medicine",
         "MD",
         "MD or DO"
+      ]
+    },
+    {
+      "company": "OpenTrain AI",
+      "title": "Family Physician AI Clinical Reviewer",
+      "url": "https://www.opentrain.ai/jobs/family-physician-ai-clinical-reviewer--cmxxk1awr00fq08kxwythrq4o/",
+      "status": "qualified",
+      "pay": "$70–$115/hr",
+      "pay_min_hourly": 70.0,
+      "pay_max_hourly": 115.0,
+      "pay_basis": "hour",
+      "pay_quote": "70–115 USD per hour; $70 to $115 per hour",
+      "employment_type": "CONTRACTOR, PART_TIME",
+      "location": "Remote (United States)",
+      "listings": 1,
+      "remote": true,
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "new": false,
+      "category": "AI expert platform",
+      "source": "page:www.opentrain.ai",
+      "via": "",
+      "physician_terms": [
+        "Physician",
+        "Clinical Reviewer",
+        "Clinical",
+        "physician",
+        "family medicine",
+        "clinical experience"
       ]
     },
     {
@@ -543,6 +572,32 @@
         "Internal Medicine",
         "Medicine",
         "medical license"
+      ]
+    },
+    {
+      "company": "OpenTrain AI",
+      "title": "Internal Medicine Physician, Care Gap Review",
+      "url": "https://www.opentrain.ai/jobs/internal-medicine-care-gap-review-physician--cmxxk1bah00g008kxifo0rb8j/",
+      "status": "qualified",
+      "pay": "$70–$115/hr",
+      "pay_min_hourly": 70.0,
+      "pay_max_hourly": 115.0,
+      "pay_basis": "hour",
+      "pay_quote": "70–115 USD per hour; $70 to $115 per hour",
+      "employment_type": "CONTRACTOR, PART_TIME",
+      "location": "Remote (United States)",
+      "listings": 1,
+      "remote": true,
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "new": false,
+      "category": "AI expert platform",
+      "source": "page:www.opentrain.ai",
+      "via": "",
+      "physician_terms": [
+        "Physician",
+        "Internal Medicine",
+        "Medicine"
       ]
     },
     {
@@ -633,34 +688,6 @@
     },
     {
       "company": "OpenTrain AI",
-      "title": "Family Physician AI Clinical Reviewer",
-      "url": "https://www.opentrain.ai/jobs/family-physician-ai-clinical-reviewer--cmxxk1awr00fq08kxwythrq4o/",
-      "status": "qualified",
-      "pay": "$70–$100/hr",
-      "pay_min_hourly": 70.0,
-      "pay_max_hourly": 100.0,
-      "pay_basis": "hour",
-      "pay_quote": "70–100 USD per hour; $70 to $100 per hour",
-      "employment_type": "CONTRACTOR, PART_TIME",
-      "location": "Remote (United States)",
-      "listings": 1,
-      "remote": true,
-      "posted": "2026-12-21",
-      "first_seen": "2026-12-21",
-      "new": false,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Physician",
-        "Clinical Reviewer",
-        "Clinical",
-        "physician",
-        "family medicine"
-      ]
-    },
-    {
-      "company": "OpenTrain AI",
       "title": "General Physician Medical Documentation AI Training",
       "url": "https://www.opentrain.ai/jobs/medical-documentation-ai-training-physician--cmxo969vi000208jq0uh1arq3/",
       "status": "qualified",
@@ -686,33 +713,6 @@
         "MD or DO",
         "family medicine",
         "clinical practice"
-      ]
-    },
-    {
-      "company": "OpenTrain AI",
-      "title": "Internal Medicine Physician Care Gap Review",
-      "url": "https://www.opentrain.ai/jobs/internal-medicine-care-gap-review-physician--cmxxk1bah00g008kxifo0rb8j/",
-      "status": "qualified",
-      "pay": "$70–$100/hr",
-      "pay_min_hourly": 70.0,
-      "pay_max_hourly": 100.0,
-      "pay_basis": "hour",
-      "pay_quote": "70–100 USD per hour; $70 to $100 per hour",
-      "employment_type": "CONTRACTOR, PART_TIME",
-      "location": "Remote (United States)",
-      "listings": 1,
-      "remote": true,
-      "posted": "2026-12-21",
-      "first_seen": "2026-12-21",
-      "new": false,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Physician",
-        "Internal Medicine",
-        "Medicine",
-        "physician"
       ]
     },
     {
@@ -799,7 +799,7 @@
     },
     {
       "company": "OpenTrain AI",
-      "title": "Clinical Trial Review for Oncologists and Haematologists",
+      "title": "Oncologists And Haematologists Clinical Trials (English)",
       "url": "https://www.opentrain.ai/jobs/oncologists-and-haematologists-which-clinical-trials-would-you-raise-40-minutes--cmy1ji6uh000008k1l49qwyic/",
       "status": "pay_unlisted",
       "pay": "",
@@ -812,7 +812,7 @@
       "listings": 1,
       "remote": true,
       "posted": "2026-12-24",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "new": true,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
