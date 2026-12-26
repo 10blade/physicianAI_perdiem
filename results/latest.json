@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:51:52Z",
+  "updated": "2026-12-26T16:54:33Z",
   "min_hourly_usd": 100.0,
   "pay_rule": "top",
   "partial_run": false,
@@ -7,10 +7,10 @@
     "qualified": 29,
     "pay_unlisted": 11,
     "new_qualified": 0,
-    "new_pay_unlisted": 1,
+    "new_pay_unlisted": 0,
     "sources_ok": 38,
     "sources_failed": 1,
-    "postings_scanned": 11724
+    "postings_scanned": 11986
   },
   "jobs": [
     {
@@ -798,32 +798,6 @@
       ]
     },
     {
-      "company": "OpenTrain AI",
-      "title": "Oncologists And Haematologists Clinical Trials (English)",
-      "url": "https://www.opentrain.ai/jobs/oncologists-and-haematologists-which-clinical-trials-would-you-raise-40-minutes--cmy1ji6uh000008k1l49qwyic/",
-      "status": "pay_unlisted",
-      "pay": "",
-      "pay_min_hourly": null,
-      "pay_max_hourly": null,
-      "pay_basis": "",
-      "pay_quote": "",
-      "employment_type": "CONTRACTOR, PART_TIME",
-      "location": "Remote (United States / Canada / United Kingdom / Ireland / Netherlands / Belgium / Germany / France / Spain / Italy / Switzerland / Australia)",
-      "listings": 1,
-      "remote": true,
-      "posted": "2026-12-24",
-      "first_seen": "2026-12-25",
-      "new": true,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Oncologists",
-        "Clinical",
-        "oncology"
-      ]
-    },
-    {
       "company": "Abridge",
       "title": "Member of Clinical Staff, Life Sciences",
       "url": "https://jobs.ashbyhq.com/Abridge/89db9a1b-a590-4f17-be65-ac21507945c0",
@@ -1384,6 +1358,32 @@
         "board-certified",
         "residency",
         "primary care"
+      ]
+    },
+    {
+      "company": "OpenTrain AI",
+      "title": "Oncologists And Haematologists Clinical Trials (English)",
+      "url": "https://www.opentrain.ai/jobs/oncologists-and-haematologists-which-clinical-trials-would-you-raise-40-minutes--cmy1ji6uh000008k1l49qwyic/",
+      "status": "pay_unlisted",
+      "pay": "",
+      "pay_min_hourly": null,
+      "pay_max_hourly": null,
+      "pay_basis": "",
+      "pay_quote": "",
+      "employment_type": "CONTRACTOR, PART_TIME",
+      "location": "Remote (United States / Canada / United Kingdom / Ireland / Netherlands / Belgium / Germany / France / Spain / Italy / Switzerland / Australia)",
+      "listings": 1,
+      "remote": true,
+      "posted": "2026-12-24",
+      "first_seen": "2026-12-25",
+      "new": false,
+      "category": "AI expert platform",
+      "source": "page:www.opentrain.ai",
+      "via": "",
+      "physician_terms": [
+        "Oncologists",
+        "Clinical",
+        "oncology"
       ]
     },
     {

@@ -1,6 +1,6 @@
 # Sources searched
 
-Run of 2026-12-25 17:51 UTC. "Matches" counts physician postings that made the report (before repeats across sources and locations are merged).
+Run of 2026-12-26 16:54 UTC. "Matches" counts physician postings that made the report (before repeats across sources and locations are merged).
 
 | Source | Board or page | Status | Postings | Matches | Note |
 |---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Run of 2026-12-25 17:51 UTC. "Matches" counts physician postings that made the r
 | Akido Labs | greenhouse:akidolabs | ✅ ok | 30 | 0 | auto-detected |
 | Alignerr | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-16) |
 | Ambience Healthcare | ashby:ambiencehealthcare | ✅ ok | 18 | 0 | auto-detected |
-| Anthropic | greenhouse:anthropic | ✅ ok | 736 | 0 |  |
+| Anthropic | greenhouse:anthropic | ✅ ok | 737 | 0 |  |
 | Atropos Health | ashby:atroposhealth | ✅ ok | 2 | 0 | auto-detected |
 | Centaur Labs | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-16) |
 | Cleerly | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-16) |
@@ -51,7 +51,7 @@ Run of 2026-12-25 17:51 UTC. "Matches" counts physician postings that made the r
 | SuperAnnotate | lever:superannotate | ✅ ok | 1 | 0 | auto-detected |
 | Surge AI | ashby:surge-ai | ✅ ok | 35 | 0 | auto-detected |
 | Tempus | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-16) |
-| Toloka AI | workable:toloka-ai | ✅ ok | 4,132 | 0 |  |
+| Toloka AI | workable:toloka-ai | ✅ ok | 4,393 | 0 |  |
 | Truveta | greenhouse:truveta | ✅ ok | 36 | 0 | auto-detected |
 | Turing | greenhouse:turing | ✅ ok | 31 | 0 | auto-detected |
 | Turing (careers page) | https://turing.betterteam.com/ | ✅ ok | 2 | 0 | 2 physician-looking links, 2 opened |

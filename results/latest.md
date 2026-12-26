@@ -1,6 +1,6 @@
 # Physician AI tasks paying $100+/hr
 
-Updated **2026-12-25 17:51 UTC** · 38 of 53 sources searched · 11,724 postings scanned
+Updated **2026-12-26 16:54 UTC** · 38 of 53 sources searched · 11,986 postings scanned
 
 ## ✅ Pays $100/hr or more — 29 roles
 
@@ -44,8 +44,8 @@ These match on role and schedule but the posting gives no rate. Many pay well; c
 
 |  | Company | Role | Type | Location | Posted |
 |---|---|---|---|---|---|
-| 🆕 | OpenTrain AI | [Oncologists And Haematologists Clinical Trials (English)](https://www.opentrain.ai/jobs/oncologists-and-haematologists-which-clinical-trials-would-you-raise-40-minutes--cmy1ji6uh000008k1l49qwyic/) | CONTRACTOR, PART TIME | Remote (United States / Canada / United King… | 2026-12-24 |
 |  | Invisible / Meridial | [Medical Specialist (Fluent in Arabic) - Freelance AI Trainer Project](https://job-boards.eu.greenhouse.io/agency/jobs/4699862101) | flexible | 2 listings · World Wide - Remote / United St… | 2025-10-24 |
+|  | OpenTrain AI | [Oncologists And Haematologists Clinical Trials (English)](https://www.opentrain.ai/jobs/oncologists-and-haematologists-which-clinical-trials-would-you-raise-40-minutes--cmy1ji6uh000008k1l49qwyic/) | CONTRACTOR, PART TIME | Remote (United States / Canada / United King… | 2026-12-24 |
 |  | Prolific | [AI Trainer - Doctors - Japan](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5042309101) | flexible | Remote | 2026-11-19 |
 |  | Prolific | [AI Trainer - Internal Medicine Doctor - Japan](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5042313101) | flexible | Remote | 2026-11-19 |
 |  | Prolific | [AI Trainer - Internal Medicine Physicians](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5042311101) | flexible | 2 listings · Remote | 2026-11-19 |
