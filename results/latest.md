@@ -1,8 +1,8 @@
 # Physician AI tasks paying $100+/hr
 
-Updated **2026-12-26 16:54 UTC** · 38 of 53 sources searched · 11,986 postings scanned
+Updated **2026-12-27 17:27 UTC** · 38 of 53 sources searched · 11,560 postings scanned
 
-## ✅ Pays $100/hr or more — 29 roles
+## ✅ Pays $100/hr or more — 30 roles
 
 |  | Company | Role | Pay | Type | Location | Posted |
 |---|---|---|---|---|---|---|
@@ -12,6 +12,7 @@ Updated **2026-12-26 16:54 UTC** · 38 of 53 sources searched · 11,986 postings
 |  | Prolific | [Ophthalmologists (Freelance - Remote)](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4884392101) | $48–$200/hr | flexible | 29 listings · Remote | 2026-06-05 |
 |  | Prolific | [Pathologists (Freelance - Remote)](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4883871101) | $48–$200/hr | flexible | 66 listings · Remote | 2026-06-04 |
 |  | OpenTrain AI | [Cardiologist (Cardiology AI Content Review)](https://www.opentrain.ai/jobs/cardiology-ai-clinical-reviewer--cmxgofier005s07jm2b428is2/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
+| 🆕 | OpenTrain AI | [Hematology and Oncology Physician](https://www.opentrain.ai/jobs/hematology-oncology-physician--cmy5xc95s006m02o3axbjyal8/) | $120–$150/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-27 |
 |  | OpenTrain AI | [Neurologist, Neurology AI Evaluation Expert (English)](https://www.opentrain.ai/jobs/neurology-ai-evaluation-expert--cmxgpj6ye000f08l1j9tv7lbi/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
 |  | OpenTrain AI | [Pediatrician AI Training Reviewer](https://www.opentrain.ai/jobs/pediatrician-ai-training-reviewer--cmxgoyyy2008k08jmz6rkv68c/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
 |  | Prolific | [AI Training - Doctors who hold an advanced degree in non-medical field](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5057049101) | $150/hr | flexible | Remote | 2026-12-02 |

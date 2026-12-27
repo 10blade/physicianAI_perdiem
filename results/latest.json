@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-26T16:54:33Z",
+  "updated": "2026-12-27T17:27:25Z",
   "min_hourly_usd": 100.0,
   "pay_rule": "top",
   "partial_run": false,
   "counts": {
-    "qualified": 29,
+    "qualified": 30,
     "pay_unlisted": 11,
-    "new_qualified": 0,
+    "new_qualified": 1,
     "new_pay_unlisted": 0,
     "sources_ok": 38,
     "sources_failed": 1,
-    "postings_scanned": 11986
+    "postings_scanned": 11560
   },
   "jobs": [
     {
@@ -166,6 +166,35 @@
         "Cardiology",
         "cardiology",
         "clinical practice"
+      ]
+    },
+    {
+      "company": "OpenTrain AI",
+      "title": "Hematology and Oncology Physician",
+      "url": "https://www.opentrain.ai/jobs/hematology-oncology-physician--cmy5xc95s006m02o3axbjyal8/",
+      "status": "qualified",
+      "pay": "$120–$150/hr",
+      "pay_min_hourly": 120.0,
+      "pay_max_hourly": 150.0,
+      "pay_basis": "hour",
+      "pay_quote": "120–150 USD per hour; $120 to $150 per hour",
+      "employment_type": "CONTRACTOR, PART_TIME",
+      "location": "Remote (United States)",
+      "listings": 1,
+      "remote": true,
+      "posted": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "new": true,
+      "category": "AI expert platform",
+      "source": "page:www.opentrain.ai",
+      "via": "",
+      "physician_terms": [
+        "Physician",
+        "Hematology",
+        "Physicians",
+        "board-certified",
+        "MD",
+        "patient care"
       ]
     },
     {

@@ -1,6 +1,6 @@
 # Sources searched
 
-Run of 2026-12-26 16:54 UTC. "Matches" counts physician postings that made the report (before repeats across sources and locations are merged).
+Run of 2026-12-27 17:27 UTC. "Matches" counts physician postings that made the report (before repeats across sources and locations are merged).
 
 | Source | Board or page | Status | Postings | Matches | Note |
 |---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Run of 2026-12-26 16:54 UTC. "Matches" counts physician postings that made the r
 | Akido Labs | greenhouse:akidolabs | ✅ ok | 30 | 0 | auto-detected |
 | Alignerr | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-16) |
 | Ambience Healthcare | ashby:ambiencehealthcare | ✅ ok | 18 | 0 | auto-detected |
-| Anthropic | greenhouse:anthropic | ✅ ok | 737 | 0 |  |
+| Anthropic | greenhouse:anthropic | ✅ ok | 738 | 0 |  |
 | Atropos Health | ashby:atroposhealth | ✅ ok | 2 | 0 | auto-detected |
 | Centaur Labs | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-16) |
 | Cleerly | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-16) |
@@ -38,20 +38,20 @@ Run of 2026-12-26 16:54 UTC. "Matches" counts physician postings that made the r
 | Notable Health | ashby:notable | ✅ ok | 10 | 0 | auto-detected |
 | OpenAI | ashby:openai | ✅ ok | 878 | 0 |  |
 | OpenEvidence | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-18) |
-| OpenTrain AI (medical jobs) | https://www.opentrain.ai/jobs/category/medical-health/ | ✅ ok | 32 | 19 | 32 physician-looking links, 25 opened |
+| OpenTrain AI (medical jobs) | https://www.opentrain.ai/jobs/category/medical-health/ | ✅ ok | 33 | 20 | 33 physician-looking links, 25 opened |
 | Pareto AI | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-16) |
 | PathAI | greenhouse:pathai | ✅ ok | 16 | 0 | auto-detected |
 | Prolific | greenhouse:prolificacademicltd | ✅ ok | 4,300 | 365 |  |
 | Rad AI | ashby:radai | ✅ ok | 22 | 0 | auto-detected |
 | Regard | ashby:regard | ✅ ok | 3 | 0 | auto-detected |
-| Scale AI | greenhouse:scaleai | ✅ ok | 145 | 1 |  |
+| Scale AI | greenhouse:scaleai | ✅ ok | 150 | 1 |  |
 | Sepal AI | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-16) |
 | Snorkel AI | greenhouse:snorkelai | ✅ ok | 40 | 0 | auto-detected |
 | Suki | greenhouse:suki | ✅ ok | 7 | 0 | auto-detected |
 | SuperAnnotate | lever:superannotate | ✅ ok | 1 | 0 | auto-detected |
 | Surge AI | ashby:surge-ai | ✅ ok | 35 | 0 | auto-detected |
 | Tempus | — | ➖ no public board | 0 | 0 | no public job board found (checked 2026-12-16) |
-| Toloka AI | workable:toloka-ai | ✅ ok | 4,393 | 0 |  |
+| Toloka AI | workable:toloka-ai | ✅ ok | 3,960 | 0 |  |
 | Truveta | greenhouse:truveta | ✅ ok | 36 | 0 | auto-detected |
 | Turing | greenhouse:turing | ✅ ok | 31 | 0 | auto-detected |
 | Turing (careers page) | https://turing.betterteam.com/ | ✅ ok | 2 | 0 | 2 physician-looking links, 2 opened |
