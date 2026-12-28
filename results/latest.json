@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-27T17:27:25Z",
+  "updated": "2026-12-28T21:36:18Z",
   "min_hourly_usd": 100.0,
   "pay_rule": "top",
   "partial_run": false,
   "counts": {
-    "qualified": 30,
+    "qualified": 29,
     "pay_unlisted": 11,
     "new_qualified": 1,
     "new_pay_unlisted": 0,
     "sources_ok": 38,
     "sources_failed": 1,
-    "postings_scanned": 11560
+    "postings_scanned": 11966
   },
   "jobs": [
     {
@@ -142,6 +142,37 @@
       ]
     },
     {
+      "company": "Doctronic",
+      "title": "Telemedicine Primary Care Physician (1099 Independent Contractor)",
+      "url": "https://jobs.ashbyhq.com/doctronic/1291b14f-59f2-480f-9173-756d95fa4131",
+      "status": "qualified",
+      "pay": "$150–$175/hr",
+      "pay_min_hourly": 150.0,
+      "pay_max_hourly": 175.0,
+      "pay_basis": "hour",
+      "pay_quote": "$150 – $175 per hour; $150 - $175 per hour",
+      "employment_type": "Contract",
+      "location": "USA",
+      "listings": 1,
+      "remote": true,
+      "posted": "2026-12-28",
+      "first_seen": "2026-12-28",
+      "new": true,
+      "category": "Health AI",
+      "source": "ashby:doctronic",
+      "via": "",
+      "physician_terms": [
+        "Physician",
+        "Primary Care",
+        "physicians",
+        "board-certified",
+        "medical license",
+        "residency",
+        "MD",
+        "MD or DO"
+      ]
+    },
+    {
       "company": "OpenTrain AI",
       "title": "Cardiologist (Cardiology AI Content Review)",
       "url": "https://www.opentrain.ai/jobs/cardiology-ai-clinical-reviewer--cmxgofier005s07jm2b428is2/",
@@ -166,35 +197,6 @@
         "Cardiology",
         "cardiology",
         "clinical practice"
-      ]
-    },
-    {
-      "company": "OpenTrain AI",
-      "title": "Hematology and Oncology Physician",
-      "url": "https://www.opentrain.ai/jobs/hematology-oncology-physician--cmy5xc95s006m02o3axbjyal8/",
-      "status": "qualified",
-      "pay": "$120–$150/hr",
-      "pay_min_hourly": 120.0,
-      "pay_max_hourly": 150.0,
-      "pay_basis": "hour",
-      "pay_quote": "120–150 USD per hour; $120 to $150 per hour",
-      "employment_type": "CONTRACTOR, PART_TIME",
-      "location": "Remote (United States)",
-      "listings": 1,
-      "remote": true,
-      "posted": "2026-12-27",
-      "first_seen": "2026-12-27",
-      "new": true,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Physician",
-        "Hematology",
-        "Physicians",
-        "board-certified",
-        "MD",
-        "patient care"
       ]
     },
     {
@@ -463,32 +465,6 @@
         "MD or DO",
         "internal medicine",
         "clinical experience"
-      ]
-    },
-    {
-      "company": "OpenTrain AI",
-      "title": "Healthcare Expert for AI Response Evaluation",
-      "url": "https://www.opentrain.ai/jobs/healthcare-expert--cmxn5i6ty000107l022xmtt8m/",
-      "status": "qualified",
-      "pay": "$60–$120/hr",
-      "pay_min_hourly": 60.0,
-      "pay_max_hourly": 120.0,
-      "pay_basis": "hour",
-      "pay_quote": "60–120 USD per hour; $60 to $120 per hour",
-      "employment_type": "CONTRACTOR",
-      "location": "Remote (Andorra / United Arab Emirates / Afghanistan / Antigua and Barbuda / Anguilla / Albania / Armenia / Angola / Antarctica / Argentina / American Samoa / Austria / Australia / Aruba / Åland Islands / Azerbaijan / Bosnia and Herzegovina / Barbados / Bangladesh / Belgium / Burkina Faso / Bulgaria / Bahrain / Burundi / Benin / Saint Barthélemy / Bermuda / Brunei / Bolivia / Bonaire, Sint Eustatius and Saba / Brazil / Bahamas / Bhutan / Bouvet Island / Botswana / Belarus / Belize / Canada / Cocos (Keeling) Islands / Congo (DRC) / Central African Republic / Congo (Republic) / Switzerland / Côte d’Ivoire / Cook Islands / Chile / Cameroon / China / Colombia / Costa Rica / Cuba / Cabo Verde / Curaçao / Christmas Island / Cyprus / Czechia / Germany / Djibouti / Denmark / Dominica / Dominican Republic / Algeria / Ecuador / Estonia / Egypt / Western Sahara / Eritrea / Spain / Ethiopia / Finland / Fiji / Falkland Islands (Malvinas) / Micronesia / Faroe Islands / France / Gabon / United Kingdom / Grenada / Georgia / French Guiana / Guernsey / Ghana / Gibraltar / Greenland / Gambia / Guinea / Guadeloupe / Equatorial Guinea / Greece / South Georgia and the South Sandwich Islands / Guatemala / Guam / Guinea-Bissau / Guyana / Hong Kong / Heard Island and McDonald Islands / Honduras / Croatia / Haiti / Hungary / Indonesia / Ireland / Israel / Isle of Man / India / British Indian Ocean Territory / Iraq / Iran / Iceland / Italy / Jersey / Jamaica / Jordan / Japan / Kenya / Kyrgyzstan / Cambodia / Kiribati / Comoros / Saint Kitts and Nevis / North Korea / South Korea / Kuwait / Cayman Islands / Kazakhstan / Laos / Lebanon / Saint Lucia / Liechtenstein / Sri Lanka / Liberia / Lesotho / Lithuania / Luxembourg / Latvia / Libya / Morocco / Monaco / Moldova / Montenegro / Saint Martin (French part) / Madagascar / Marshall Islands / North Macedonia / Mali / Myanmar / Mongolia / Macao / Northern Mariana Islands / Martinique / Mauritania / Montserrat / Malta / Mauritius / Maldives / Malawi / Mexico / Malaysia / Mozambique / Namibia / New Caledonia / Niger / Norfolk Island / Nigeria / Nicaragua / Netherlands / Norway / Nepal / Nauru / Niue / New Zealand / Oman / Panama / Peru / French Polynesia / Papua New Guinea / Philippines / Pakistan / Poland / Saint Pierre and Miquelon / Pitcairn / Puerto Rico / Palestine / Portugal / Palau / Paraguay / Qatar / Réunion / Romania / Serbia / Russia / Rwanda / Saudi Arabia / Solomon Islands / Seychelles / Sudan / Sweden / Singapore / Saint Helena, Ascension and Tristan da Cunha / Slovenia / Svalbard and Jan Mayen / Slovakia / Sierra Leone / San Marino / Senegal / Somalia / Suriname / South Sudan / Sao Tome and Principe / El Salvador / Sint Maarten (Dutch part) / Syria / Eswatini / Turks and Caicos Islands / Chad / French Southern Territories / Togo / Thailand / Tajikistan / Tokelau / Timor-Leste / Turkmenistan / Tunisia / Tonga / Türkiye / Trinidad and Tobago / Tuvalu / Taiwan / Tanzania / Ukraine / Uganda / United States Minor Outlying Islands / United States / Uruguay / Uzbekistan / Holy See / Saint Vincent and the Grenadines / Venezuela / Virgin Islands (British) / Virgin Islands (U.S.) / Vietnam / Vanuatu / Wallis and Futuna / Samoa / Yemen / Mayotte / South Africa / Zambia / Zimbabwe)",
-      "listings": 1,
-      "remote": true,
-      "posted": "2026-12-14",
-      "first_seen": "2026-12-24",
-      "new": false,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Healthcare Expert",
-        "Healthcare",
-        "patient care"
       ]
     },
     {
@@ -1179,37 +1155,6 @@
         "MD",
         "MD or DO",
         "Obstetrics"
-      ]
-    },
-    {
-      "company": "Doctronic",
-      "title": "Medical Director, Doctronic",
-      "url": "https://jobs.ashbyhq.com/doctronic/97cbd557-e802-48aa-b1ff-0e602b8354e8",
-      "status": "salaried",
-      "pay": "≈$120.19–$144.23/hr (annual rate)",
-      "pay_min_hourly": 120.19,
-      "pay_max_hourly": 144.23,
-      "pay_basis": "year",
-      "pay_quote": "$250K – $300K",
-      "employment_type": "FullTime",
-      "location": "USA",
-      "listings": 1,
-      "remote": true,
-      "posted": "2026-02-10",
-      "first_seen": "",
-      "new": false,
-      "category": "Health AI",
-      "source": "ashby:doctronic",
-      "via": "",
-      "physician_terms": [
-        "Medical Director",
-        "Medical",
-        "physician",
-        "residency",
-        "MD",
-        "MD or DO",
-        "Family Medicine",
-        "clinicians"
       ]
     },
     {

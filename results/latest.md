@@ -1,8 +1,8 @@
 # Physician AI tasks paying $100+/hr
 
-Updated **2026-12-27 17:27 UTC** · 38 of 53 sources searched · 11,560 postings scanned
+Updated **2026-12-28 21:36 UTC** · 38 of 53 sources searched · 11,966 postings scanned
 
-## ✅ Pays $100/hr or more — 30 roles
+## ✅ Pays $100/hr or more — 29 roles
 
 |  | Company | Role | Pay | Type | Location | Posted |
 |---|---|---|---|---|---|---|
@@ -11,8 +11,8 @@ Updated **2026-12-27 17:27 UTC** · 38 of 53 sources searched · 11,560 postings
 |  | Prolific | [Cardiologists (Freelance - Remote)](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4883924101) | $48–$200/hr | flexible | 63 listings · Remote | 2026-06-04 |
 |  | Prolific | [Ophthalmologists (Freelance - Remote)](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4884392101) | $48–$200/hr | flexible | 29 listings · Remote | 2026-06-05 |
 |  | Prolific | [Pathologists (Freelance - Remote)](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4883871101) | $48–$200/hr | flexible | 66 listings · Remote | 2026-06-04 |
+| 🆕 | Doctronic | [Telemedicine Primary Care Physician (1099 Independent Contractor)](https://jobs.ashbyhq.com/doctronic/1291b14f-59f2-480f-9173-756d95fa4131) | $150–$175/hr | Contract | USA | 2026-12-28 |
 |  | OpenTrain AI | [Cardiologist (Cardiology AI Content Review)](https://www.opentrain.ai/jobs/cardiology-ai-clinical-reviewer--cmxgofier005s07jm2b428is2/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
-| 🆕 | OpenTrain AI | [Hematology and Oncology Physician](https://www.opentrain.ai/jobs/hematology-oncology-physician--cmy5xc95s006m02o3axbjyal8/) | $120–$150/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-27 |
 |  | OpenTrain AI | [Neurologist, Neurology AI Evaluation Expert (English)](https://www.opentrain.ai/jobs/neurology-ai-evaluation-expert--cmxgpj6ye000f08l1j9tv7lbi/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
 |  | OpenTrain AI | [Pediatrician AI Training Reviewer](https://www.opentrain.ai/jobs/pediatrician-ai-training-reviewer--cmxgoyyy2008k08jmz6rkv68c/) | $100–$150/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
 |  | Prolific | [AI Training - Doctors who hold an advanced degree in non-medical field](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5057049101) | $150/hr | flexible | Remote | 2026-12-02 |
@@ -23,7 +23,6 @@ Updated **2026-12-27 17:27 UTC** · 38 of 53 sources searched · 11,560 postings
 |  | Prolific | [AI Training - Improving AI Trust and Safety - United States (Remote) — 46 roles incl. Phy…](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5040417101) | $130+/hr | flexible | 46 listings · Remote | 2026-11-18 |
 |  | Invisible / Meridial | [Medical Doctor (UK) - Freelance AI Trainer Project](https://job-boards.eu.greenhouse.io/agency/jobs/4687929101) | $40–$120/hr | flexible | United Kingdom | 2025-10-08 |
 |  | Invisible / Meridial | [Medical Doctor (US) - Freelance AI Trainer Project](https://job-boards.eu.greenhouse.io/agency/jobs/4687913101) | $40–$120/hr | flexible | United States of America | 2025-10-08 |
-|  | OpenTrain AI | [Healthcare Expert for AI Response Evaluation](https://www.opentrain.ai/jobs/healthcare-expert--cmxn5i6ty000107l022xmtt8m/) | $60–$120/hr | CONTRACTOR | Remote (Andorra / United Arab Emirates / Afg… | 2026-12-14 |
 |  | OpenTrain AI | [Family Medicine Hospitalist (English)](https://www.opentrain.ai/jobs/family-medicine-hospitalist--cmxfecnyc008o08jxq4co483l/) | $80–$115/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
 |  | OpenTrain AI | [Family Physician AI Clinical Reviewer](https://www.opentrain.ai/jobs/family-physician-ai-clinical-reviewer--cmxxk1awr00fq08kxwythrq4o/) | $70–$115/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-21 |
 |  | OpenTrain AI | [Internal Medicine Hospitalist AI Training Reviewer](https://www.opentrain.ai/jobs/internal-medicine-hospitalist-ai-training-reviewer--cmxfecnj2008d08jxbe56qaw6/) | $80–$115/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |

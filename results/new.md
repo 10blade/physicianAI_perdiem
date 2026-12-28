@@ -2,6 +2,6 @@
 
 |  | Company | Role | Pay | Type | Location | Posted |
 |---|---|---|---|---|---|---|
-| 🆕 | OpenTrain AI | [Hematology and Oncology Physician](https://www.opentrain.ai/jobs/hematology-oncology-physician--cmy5xc95s006m02o3axbjyal8/) | $120–$150/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-27 |
+| 🆕 | Doctronic | [Telemedicine Primary Care Physician (1099 Independent Contractor)](https://jobs.ashbyhq.com/doctronic/1291b14f-59f2-480f-9173-756d95fa4131) | $150–$175/hr | Contract | USA | 2026-12-28 |
 
 Full list: [results/latest.md](https://github.com/10blade/physicianAI_perdiem/blob/main/results/latest.md)
