@@ -2,6 +2,6 @@
 
 |  | Company | Role | Pay | Type | Location | Posted |
 |---|---|---|---|---|---|---|
-| 🆕 | Doctronic | [Telemedicine Primary Care Physician (1099 Independent Contractor)](https://jobs.ashbyhq.com/doctronic/1291b14f-59f2-480f-9173-756d95fa4131) | $150–$175/hr | Contract | USA | 2026-12-28 |
+| 🆕 | OpenTrain AI | [Internal Medicine Physician (Preventive Care)](https://www.opentrain.ai/jobs/internal-medicine-care-gap-review-physician--cmxxk1bah00g008kxifo0rb8j/) | $70–$115/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-21 |
 
 Full list: [results/latest.md](https://github.com/10blade/physicianAI_perdiem/blob/main/results/latest.md)

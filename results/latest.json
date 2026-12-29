@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T21:36:18Z",
+  "updated": "2026-12-29T18:57:36Z",
   "min_hourly_usd": 100.0,
   "pay_rule": "top",
   "partial_run": false,
@@ -10,7 +10,7 @@
     "new_pay_unlisted": 0,
     "sources_ok": 38,
     "sources_failed": 1,
-    "postings_scanned": 11966
+    "postings_scanned": 11804
   },
   "jobs": [
     {
@@ -157,7 +157,7 @@
       "remote": true,
       "posted": "2026-12-28",
       "first_seen": "2026-12-28",
-      "new": true,
+      "new": false,
       "category": "Health AI",
       "source": "ashby:doctronic",
       "via": "",
@@ -554,6 +554,33 @@
     },
     {
       "company": "OpenTrain AI",
+      "title": "Internal Medicine Physician (Preventive Care)",
+      "url": "https://www.opentrain.ai/jobs/internal-medicine-care-gap-review-physician--cmxxk1bah00g008kxifo0rb8j/",
+      "status": "qualified",
+      "pay": "$70–$115/hr",
+      "pay_min_hourly": 70.0,
+      "pay_max_hourly": 115.0,
+      "pay_basis": "hour",
+      "pay_quote": "70–115 USD per hour; $70 to $115 per hour",
+      "employment_type": "CONTRACTOR, PART_TIME",
+      "location": "Remote (United States)",
+      "listings": 1,
+      "remote": true,
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-29",
+      "new": true,
+      "category": "AI expert platform",
+      "source": "page:www.opentrain.ai",
+      "via": "",
+      "physician_terms": [
+        "Physician",
+        "Internal Medicine",
+        "Medicine",
+        "physician"
+      ]
+    },
+    {
+      "company": "OpenTrain AI",
       "title": "Internal Medicine Physician Care Gap Reviewer",
       "url": "https://www.opentrain.ai/jobs/internal-medicine-physician-care-gap-reviewer--cmxtjz912005t07kzu7pu0nj4/",
       "status": "qualified",
@@ -577,32 +604,6 @@
         "Internal Medicine",
         "Medicine",
         "medical license"
-      ]
-    },
-    {
-      "company": "OpenTrain AI",
-      "title": "Internal Medicine Physician, Care Gap Review",
-      "url": "https://www.opentrain.ai/jobs/internal-medicine-care-gap-review-physician--cmxxk1bah00g008kxifo0rb8j/",
-      "status": "qualified",
-      "pay": "$70–$115/hr",
-      "pay_min_hourly": 70.0,
-      "pay_max_hourly": 115.0,
-      "pay_basis": "hour",
-      "pay_quote": "70–115 USD per hour; $70 to $115 per hour",
-      "employment_type": "CONTRACTOR, PART_TIME",
-      "location": "Remote (United States)",
-      "listings": 1,
-      "remote": true,
-      "posted": "2026-12-21",
-      "first_seen": "2026-12-21",
-      "new": false,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Physician",
-        "Internal Medicine",
-        "Medicine"
       ]
     },
     {
