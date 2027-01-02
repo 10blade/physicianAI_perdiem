@@ -1,8 +1,8 @@
 # Physician AI tasks paying $100+/hr
 
-Updated **2027-01-01 18:56 UTC** · 39 of 53 sources searched · 11,830 postings scanned
+Updated **2027-01-02 17:28 UTC** · 39 of 53 sources searched · 11,832 postings scanned
 
-## ✅ Pays $100/hr or more — 30 roles
+## ✅ Pays $100/hr or more — 29 roles
 
 |  | Company | Role | Pay | Type | Location | Posted |
 |---|---|---|---|---|---|---|
@@ -25,17 +25,16 @@ Updated **2027-01-01 18:56 UTC** · 39 of 53 sources searched · 11,830 postings
 |  | Invisible / Meridial | [Medical Doctor (US) - Freelance AI Trainer Project](https://job-boards.eu.greenhouse.io/agency/jobs/4687913101) | $40–$120/hr | flexible | United States of America | 2025-10-08 |
 |  | OpenTrain AI (medical jobs) | [Hire Medical Experts for AI Training](https://www.opentrain.ai/hire/medical-experts/) | $10–$120/hr | flexible |  | — |
 |  | OpenTrain AI | [Family Medicine Hospitalist (English)](https://www.opentrain.ai/jobs/family-medicine-hospitalist--cmxfecnyc008o08jxq4co483l/) | $80–$115/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
-| 🆕 | OpenTrain AI | [Internal Medicine Hospitalist AI Training Reviewer (English)](https://www.opentrain.ai/jobs/internal-medicine-hospitalist-ai-training-reviewer--cmxfecnj2008d08jxbe56qaw6/) | $80–$115/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
+|  | OpenTrain AI | [Internal Medicine Hospitalist AI Training Reviewer (English)](https://www.opentrain.ai/jobs/internal-medicine-hospitalist-ai-training-reviewer--cmxfecnj2008d08jxbe56qaw6/) | $80–$115/hr | CONTRACTOR, PART TIME | Remote (United Arab Emirates / Argentina / A… | 2026-12-09 |
 |  | OpenTrain AI | [Internal Medicine Physician Care Gap Reviewer](https://www.opentrain.ai/jobs/internal-medicine-physician-care-gap-reviewer--cmxtjz912005t07kzu7pu0nj4/) | $80–$115/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-18 |
-|  | OpenTrain AI | [Senior Physician Adjudicator, Internal/Family Medicine](https://www.opentrain.ai/jobs/senior-physician-care-gap-adjudicator--cmxtl10z6000d08jya2tcsmo2/) | $80–$115/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-18 |
+| 🆕 | OpenTrain AI | [Senior Physician Care Gap Adjudicator](https://www.opentrain.ai/jobs/senior-physician-care-gap-adjudicator--cmxtl10z6000d08jya2tcsmo2/) | $80–$115/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-18 |
 |  | OpenTrain AI | [Family Medicine Physician](https://www.opentrain.ai/jobs/family-medicine-ai-care-gap-reviewer--cmxtjz8m3005i07kzo9184si7/) | $80–$105/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-18 |
 |  | OpenTrain AI | [Family Medicine Physician (AI Evaluation)](https://www.opentrain.ai/jobs/family-medicine-ai-evaluation-physician--cmxthatvr001108kzu3u34as1/) | $70–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-18 |
 |  | OpenTrain AI | [Family Physician AI Clinical Reviewer](https://www.opentrain.ai/jobs/family-physician-ai-clinical-reviewer--cmxxk1awr00fq08kxwythrq4o/) | $70–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-21 |
 |  | OpenTrain AI | [Internal Medicine Physician](https://www.opentrain.ai/jobs/internal-medicine-care-gap-review-physician--cmxxk1bah00g008kxifo0rb8j/) | $70–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-21 |
 |  | OpenTrain AI | [Outpatient Primary Care Physician AI Reviewer](https://www.opentrain.ai/jobs/primary-care-clinical-ai-review-physician--cmxtg9a43001i07jvjahb1myo/) | $70–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-18 |
-| 🆕 | OpenTrain AI | [Pediatric Clinician](https://www.opentrain.ai/jobs/pediatric-care-gap-review-clinician--cmxz2qrdb000f08jv32drcp07/) | $70–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-22 |
 |  | OpenTrain AI | [Primary Care Physician AI Evaluation Expert](https://www.opentrain.ai/jobs/primary-care-physician-ai-evaluation-expert--cmxr0tjnj00az08icz2kxdq5e/) | $70–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-17 |
-| 🆕 | OpenTrain AI | [Primary Care Physician Medical Documentation Review](https://www.opentrain.ai/jobs/primary-care-physician-medical-documentation-review--cmxo969vi000208jq0uh1arq3/) | $80–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-15 |
+|  | OpenTrain AI | [Primary Care Physician Medical Documentation Review](https://www.opentrain.ai/jobs/primary-care-physician-medical-documentation-review--cmxo969vi000208jq0uh1arq3/) | $80–$100/hr | CONTRACTOR, PART TIME | Remote (United States) | 2026-12-15 |
 
 🆕 = new since the last run. Pay is copied from the posting; a role counts when the top of the posted range reaches $100/hr. ≈ marks an hourly estimate converted from a daily (÷8) or annual (÷2,080) figure.
 

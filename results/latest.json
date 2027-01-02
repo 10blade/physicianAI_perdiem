@@ -1,16 +1,16 @@
 {
-  "updated": "2027-01-01T18:56:47Z",
+  "updated": "2027-01-02T17:28:19Z",
   "min_hourly_usd": 100.0,
   "pay_rule": "top",
   "partial_run": false,
   "counts": {
-    "qualified": 30,
+    "qualified": 29,
     "pay_unlisted": 11,
-    "new_qualified": 3,
+    "new_qualified": 1,
     "new_pay_unlisted": 0,
     "sources_ok": 39,
     "sources_failed": 1,
-    "postings_scanned": 11830
+    "postings_scanned": 11832
   },
   "jobs": [
     {
@@ -35,9 +35,6 @@
       "via": "",
       "physician_terms": [
         "Otolaryngologist",
-        "medical degree",
-        "residency",
-        "MD",
         "otolaryngology"
       ]
     },
@@ -63,10 +60,7 @@
       "via": "",
       "physician_terms": [
         "Urologist",
-        "medical degree",
-        "residency",
-        "MD",
-        "urology"
+        "Urologists"
       ]
     },
     {
@@ -196,9 +190,7 @@
         "Cardiology",
         "Clinical Reviewer",
         "Clinical",
-        "board-certified",
-        "cardiology",
-        "clinical practice"
+        "cardiology"
       ]
     },
     {
@@ -223,10 +215,7 @@
       "via": "",
       "physician_terms": [
         "Neurologist",
-        "board-certified",
-        "residency",
-        "neurology",
-        "clinical practice"
+        "neurology"
       ]
     },
     {
@@ -250,10 +239,7 @@
       "source": "page:www.opentrain.ai",
       "via": "",
       "physician_terms": [
-        "Pediatrician",
-        "Board-certified",
-        "residency",
-        "clinical practice"
+        "Pediatrician"
       ]
     },
     {
@@ -520,10 +506,7 @@
       "physician_terms": [
         "Hospitalist",
         "Family Medicine",
-        "Medicine",
-        "MD",
-        "MD or DO",
-        "hospitalist"
+        "Medicine"
       ]
     },
     {
@@ -542,17 +525,14 @@
       "remote": true,
       "posted": "2026-12-09",
       "first_seen": "2027-01-01",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
       "physician_terms": [
         "Hospitalist",
         "Internal Medicine",
-        "Medicine",
-        "MD",
-        "MD or DO",
-        "hospitalist"
+        "Medicine"
       ]
     },
     {
@@ -578,13 +558,12 @@
       "physician_terms": [
         "Physician",
         "Internal Medicine",
-        "Medicine",
-        "medical license"
+        "Medicine"
       ]
     },
     {
       "company": "OpenTrain AI",
-      "title": "Senior Physician Adjudicator, Internal/Family Medicine",
+      "title": "Senior Physician Care Gap Adjudicator",
       "url": "https://www.opentrain.ai/jobs/senior-physician-care-gap-adjudicator--cmxtl10z6000d08jya2tcsmo2/",
       "status": "qualified",
       "pay": "$80–$115/hr",
@@ -597,18 +576,15 @@
       "listings": 1,
       "remote": true,
       "posted": "2026-12-18",
-      "first_seen": "2026-12-30",
-      "new": false,
+      "first_seen": "2027-01-02",
+      "new": true,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
       "physician_terms": [
         "Physician",
-        "Family Medicine",
-        "Medicine",
-        "physician",
         "Internal Medicine",
-        "clinician"
+        "clinicians"
       ]
     },
     {
@@ -634,8 +610,7 @@
       "physician_terms": [
         "Physician",
         "Family Medicine",
-        "Medicine",
-        "physician"
+        "Medicine"
       ]
     },
     {
@@ -662,9 +637,7 @@
         "Physician",
         "Family Medicine",
         "Medicine",
-        "physician",
-        "family medicine",
-        "clinical experience"
+        "family medicine"
       ]
     },
     {
@@ -691,9 +664,7 @@
         "Physician",
         "Clinical Reviewer",
         "Clinical",
-        "physician",
-        "family medicine",
-        "clinical experience"
+        "family medicine"
       ]
     },
     {
@@ -719,8 +690,7 @@
       "physician_terms": [
         "Physician",
         "Internal Medicine",
-        "Medicine",
-        "physician"
+        "Medicine"
       ]
     },
     {
@@ -746,36 +716,7 @@
       "physician_terms": [
         "Physician",
         "Primary Care",
-        "physician",
-        "family medicine",
-        "clinical experience"
-      ]
-    },
-    {
-      "company": "OpenTrain AI",
-      "title": "Pediatric Clinician",
-      "url": "https://www.opentrain.ai/jobs/pediatric-care-gap-review-clinician--cmxz2qrdb000f08jv32drcp07/",
-      "status": "qualified",
-      "pay": "$70–$100/hr",
-      "pay_min_hourly": 70.0,
-      "pay_max_hourly": 100.0,
-      "pay_basis": "hour",
-      "pay_quote": "$70 to $100 per hour",
-      "employment_type": "CONTRACTOR, PART_TIME",
-      "location": "Remote (United States)",
-      "listings": 1,
-      "remote": true,
-      "posted": "2026-12-22",
-      "first_seen": "2027-01-01",
-      "new": true,
-      "category": "AI expert platform",
-      "source": "page:www.opentrain.ai",
-      "via": "",
-      "physician_terms": [
-        "Clinician",
-        "physician",
-        "Pediatrics",
-        "Clinicians"
+        "primary care"
       ]
     },
     {
@@ -802,8 +743,7 @@
         "Physician",
         "Primary Care",
         "physician",
-        "family medicine",
-        "clinical experience"
+        "primary care"
       ]
     },
     {
@@ -822,7 +762,7 @@
       "remote": true,
       "posted": "2026-12-15",
       "first_seen": "2027-01-01",
-      "new": true,
+      "new": false,
       "category": "AI expert platform",
       "source": "page:www.opentrain.ai",
       "via": "",
@@ -830,9 +770,7 @@
         "Physician",
         "Primary Care",
         "Medical",
-        "physician",
-        "primary care",
-        "clinical experience"
+        "physician"
       ]
     },
     {
